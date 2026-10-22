@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPU Geometry — Normal Debug</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <main class="app">
+      <section class="stage">
+        <canvas id="glcanvas"></canvas>
+      </section>
+
+      <aside class="panel">
+        <div class="group">
+          <div class="row-title">Параметры ландшафта</div>
+
+          <label class="control-row" for="maxTessellationLevel">
+            <span>Max LOD</span>
+            <input id="maxTessellationLevel" type="range" min="40" max="900" step="10" value="520" />
+            <b id="maxTessellationLevelValue">520</b>
+          </label>
+
+          <label class="control-row" for="heightScale">
+            <span>Высота</span>
+            <input id="heightScale" type="range" min="0" max="3" step="0.01" value="1.25" />
+            <b id="heightScaleValue">1.25</b>
+          </label>
+
+          <label class="check-row" for="wireframeToggle">
+            <input id="wireframeToggle" type="checkbox" checked />
+            <span>Показать сетку</span>
+          </label>
+
+          <label class="check-row" for="autoRotateToggle">
+            <input id="autoRotateToggle" type="checkbox" />
+            <span>Автовращение камеры</span>
+          </label>
+        </div>
+
+        <div class="group info">
+          <div class="row-title">Информация</div>
+          <div id="distanceInfo">Distance: 0</div>
+          <div id="lodInfo">LOD: 0</div>
+          <div id="meshInfo">Vertices: 0 | Triangles: 0</div>
+          <div id="normalInfo">Normals: OFF (N)</div>
+        </div>
+
+        <div class="group help">
+          <div class="row-title">Управление</div>
+          <p>ЛКМ + движение мыши — вращение камеры.</p>
+          <p>Колесо мыши — приблизить / отдалить.</p>
+          <p><b>N</b> — включить / выключить debug-нормали поверх треугольников.</p>
+        </div>
+      </aside>
+    </main>
+
+    <script src="./index.js"></script>
+  </body>
+</html>

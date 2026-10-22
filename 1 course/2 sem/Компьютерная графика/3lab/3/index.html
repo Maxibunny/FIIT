@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Лабораторная WebGL: Освещение</title>
+
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #11131c;
+      }
+
+      canvas {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+      .ui {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        width: 315px;
+        background: rgba(255, 255, 255, 0.94);
+        padding: 14px;
+        border-radius: 12px;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+        font-family: Arial, sans-serif;
+        z-index: 10;
+        color: #171717;
+      }
+
+      .ui h2 {
+        margin: 0 0 8px 0;
+        font-size: 17px;
+      }
+
+      .ui p {
+        margin: 0 0 10px 0;
+        font-size: 12px;
+        line-height: 1.35;
+        color: #444;
+      }
+
+      .row {
+        display: grid;
+        grid-template-columns: 1fr 54px;
+        gap: 8px;
+        align-items: center;
+        margin-top: 9px;
+      }
+
+      .row label,
+      .select-label,
+      .check-label {
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .value {
+        font-size: 12px;
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+
+      input[type="range"],
+      select {
+        width: 100%;
+      }
+
+      select {
+        margin-top: 4px;
+        padding: 5px;
+      }
+
+      .select-block {
+        margin-top: 10px;
+      }
+
+      .check-label {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        margin-top: 10px;
+      }
+
+      .hint {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #d8d8d8;
+        font-size: 12px;
+        color: #555;
+        line-height: 1.35;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="ui">
+      <h2>Лабораторная: освещение</h2>
+
+      <p>
+        Чтобы увидеть блики, выбери модель освещения «Фонг» или «Блинн-Фонг»,
+        модель закраски «Фонг», а силу блика поставь выше 1.0.
+      </p>
+
+      <div class="select-block">
+        <div class="select-label">Модель закраски</div>
+        <select id="shading">
+          <option value="gouraud">Гуро: освещение считается в вершинах</option>
+          <option value="phong" selected>Фонг: освещение считается в пикселях</option>
+        </select>
+      </div>
+
+      <div class="select-block">
+        <div class="select-label">Модель освещения</div>
+        <select id="model">
+          <option value="lambert">Ламберт: только диффузное освещение</option>
+          <option value="phong" selected>Фонг: диффузное + зеркальное освещение</option>
+          <option value="blinn">Блинн-Фонг: улучшенная зеркальная составляющая</option>
+          <option value="toon">Тун-шейдинг: мультяшные ступени света</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <label for="linear">Линейное затухание</label>
+        <span class="value" id="linearValue">0.08</span>
+      </div>
+      <input type="range" id="linear" min="0" max="0.6" step="0.01" value="0.08" />
+
+      <div class="row">
+        <label for="quadratic">Квадратичное затухание</label>
+        <span class="value" id="quadraticValue">0.02</span>
+      </div>
+      <input type="range" id="quadratic" min="0" max="0.25" step="0.005" value="0.02" />
+
+      <div class="row">
+        <label for="ambient">Сила фонового света</label>
+        <span class="value" id="ambientValue">0.16</span>
+      </div>
+      <input type="range" id="ambient" min="0" max="0.9" step="0.01" value="0.16" />
+
+      <div class="row">
+        <label for="specular">Сила блика</label>
+        <span class="value" id="specularValue">1.50</span>
+      </div>
+      <input type="range" id="specular" min="0" max="3" step="0.05" value="1.5" />
+
+      <div class="row">
+        <label for="shininess">Размер / резкость блика</label>
+        <span class="value" id="shininessValue">48</span>
+      </div>
+      <input type="range" id="shininess" min="4" max="128" step="1" value="48" />
+
+      <label class="check-label">
+        <input type="checkbox" id="animateLight" checked />
+        Двигать точечный источник света
+      </label>
+
+      <div class="hint">
+        Ламберт специально не показывает блики. Блики появляются в моделях
+        Фонга и Блинна-Фонга за счёт зеркальной составляющей.
+        Названия моделей в коде оставлены на английском: snowman, model2, finalBaseMesh.
+      </div>
+    </div>
+
+    <canvas id="glcanvas"></canvas>
+
+    <script src="./snowmanData.js"></script>
+    <script src="./model2Data.js"></script>
+    <script src="./finalBaseMeshData.js"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>

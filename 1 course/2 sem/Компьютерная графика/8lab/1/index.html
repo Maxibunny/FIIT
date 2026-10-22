@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGL2 — программируемая геометрия</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <main class="app">
+      <section class="viewport-card">
+        <canvas id="glcanvas"></canvas>
+      </section>
+
+      <aside class="panel">
+        <div class="panel-block compact-info">
+          <div class="info-title">Тесселяционный ландшафт</div>
+          <div class="info-text">
+            Патч 10×10 разбивается на сетку. Карта высот 256×256 поднимает вершины на GPU.
+          </div>
+        </div>
+
+        <div class="panel-block">
+          <label class="control-row">
+            <span>Уровень тесселяции</span>
+            <input id="tessellationLevel" type="range" min="4" max="180" step="1" value="80" />
+            <b id="tessellationLevelValue">80</b>
+          </label>
+
+          <label class="control-row">
+            <span>Высота рельефа</span>
+            <input id="heightScale" type="range" min="0" max="3.5" step="0.01" value="1.35" />
+            <b id="heightScaleValue">1.35</b>
+          </label>
+
+          <label class="control-row">
+            <span>Детальность шума</span>
+            <input id="noiseScale" type="range" min="2" max="12" step="0.1" value="5.5" />
+            <b id="noiseScaleValue">5.5</b>
+          </label>
+        </div>
+
+        <div class="panel-block check-list">
+          <label>
+            <input id="wireframeToggle" type="checkbox" checked />
+            Показать сетку
+          </label>
+
+          <label>
+            <input id="basePatchToggle" type="checkbox" checked />
+            Показать исходный патч
+          </label>
+
+          <label>
+            <input id="autoRotateToggle" type="checkbox" />
+            Автовращение камеры
+          </label>
+        </div>
+
+        <div class="panel-block stats">
+          <div><span>Вершины:</span><b id="vertexInfo">0</b></div>
+          <div><span>Треугольники:</span><b id="triangleInfo">0</b></div>
+          <div><span>Карта высот:</span><b>256×256</b></div>
+          <div><span>Патч:</span><b>10×10, 4 вершины</b></div>
+        </div>
+
+        <div class="panel-block help">
+          ЛКМ + движение мыши — вращать камеру.<br />
+          Колесо мыши — приблизить или отдалить.
+        </div>
+      </aside>
+    </main>
+
+    <script src="./index.js" defer></script>
+  </body>
+</html>

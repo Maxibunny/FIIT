@@ -1,0 +1,1 @@
+﻿// Common site scripts can be placed here.

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGL Particle Systems Lab</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <main class="app">
+      <section class="work-area" aria-label="Рабочая область WebGL">
+        <canvas id="glcanvas"></canvas>
+        <canvas id="fpsGraphCanvas"></canvas>
+      </section>
+
+      <aside class="side-panel" aria-label="Управление эффектами">
+        <div class="buttons">
+          <button class="effect-btn active" data-effect="sparkler">1. Бенгальский огонь</button>
+          <button class="effect-btn" data-effect="smoke">2. Дым</button>
+          <button class="effect-btn" data-effect="snow">3. Снег</button>
+          <button class="effect-btn" data-effect="steam">4. Пар</button>
+          <button class="effect-btn" data-effect="firework">5. Фейерверк</button>
+          <button class="effect-btn" data-effect="nebula">6. Туманность</button>
+          <button class="effect-btn" data-effect="optimize">7. Оптимизация 5000</button>
+        </div>
+
+        <div class="control-card">
+          <label for="fpsModeSelect">Лимит FPS</label>
+          <select id="fpsModeSelect">
+            <option value="0" selected>Native / максимум браузера</option>
+            <option value="120">120 FPS</option>
+            <option value="60">60 FPS</option>
+            <option value="30">30 FPS</option>
+          </select>
+          <button id="restartBenchmarkButton" type="button">Перезапустить тест 7</button>
+        </div>
+
+        <div class="stats">
+          <div><span>Эффект</span><b id="effectName">Бенгальский огонь</b></div>
+          <div><span>Частицы</span><b id="particleCount">0</b></div>
+          <div><span>FPS</span><b id="fpsCounter">0</b></div>
+          <div><span>Live FPS</span><b id="liveFpsCounter">0</b></div>
+          <div><span>Режим</span><b id="blendInfo">additive</b></div>
+          <div><span>Статус</span><b id="screenInfo">Клавиши 1–7</b></div>
+        </div>
+
+        <p id="effectDescription" class="hidden-description"></p>
+      </aside>
+    </main>
+
+    <script src="./index.js"></script>
+  </body>
+</html>

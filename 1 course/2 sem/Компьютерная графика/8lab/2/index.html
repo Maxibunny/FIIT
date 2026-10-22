@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGL2 — Adaptive LOD Terrain</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <section class="viewport-card">
+        <canvas id="glcanvas"></canvas>
+      </section>
+
+      <aside class="panel">
+        <div class="panel-title">Adaptive LOD Terrain</div>
+
+        <div class="control">
+          <div class="control-head">
+            <label for="maxTessellationLevel">Max LOD</label>
+            <b id="maxTessellationLevelValue">520</b>
+          </div>
+          <input id="maxTessellationLevel" type="range" min="40" max="900" step="10" value="520" />
+        </div>
+
+        <div class="control">
+          <div class="control-head">
+            <label for="heightScale">Высота</label>
+            <b id="heightScaleValue">1.25</b>
+          </div>
+          <input id="heightScale" type="range" min="0" max="3" step="0.01" value="1.25" />
+        </div>
+
+        <label class="checkbox-row">
+          <input id="wireframeToggle" type="checkbox" checked />
+          <span>Показать сетку</span>
+        </label>
+
+        <label class="checkbox-row">
+          <input id="autoRotateToggle" type="checkbox" />
+          <span>Автовращение</span>
+        </label>
+
+        <div class="stats">
+          <div><span>Distance</span><b id="distanceInfo">0</b></div>
+          <div><span>LOD</span><b id="lodInfo">0</b></div>
+          <div><span>Vertices</span><b id="verticesInfo">0</b></div>
+          <div><span>Triangles</span><b id="trianglesInfo">0</b></div>
+        </div>
+
+        <div class="help">
+          ЛКМ + мышь — вращение камеры.<br />
+          Колесо мыши — приблизить / отдалить.<br />
+          Чем ближе камера, тем плотнее сетка.
+        </div>
+      </aside>
+    </div>
+
+    <script src="./index.js"></script>
+  </body>
+</html>

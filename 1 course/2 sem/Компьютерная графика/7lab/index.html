@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGL Post Processing Lab</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <main class="app">
+      <section class="viewport-card">
+        <canvas id="glcanvas"></canvas>
+      </section>
+
+      <aside class="control-panel">
+        <div class="panel-title">Постобработка</div>
+
+        <div class="toggles">
+          <label><input id="bloomToggle" type="checkbox" checked /> Bloom</label>
+          <p class="effect-note">Свечение: выделяет яркие пиксели, размывает их и накладывает обратно на сцену.</p>
+
+          <label><input id="vignetteToggle" type="checkbox" checked /> Vignette</label>
+          <p class="effect-note">Виньетка: затемняет края кадра, чтобы взгляд уходил к центру сцены.</p>
+
+          <label><input id="grainToggle" type="checkbox" checked /> Grain</label>
+          <p class="effect-note">Зерно: добавляет псевдослучайный шум, похожий на плёночную фактуру.</p>
+
+          <label><input id="dofToggle" type="checkbox" checked /> Depth of Field</label>
+          <p class="effect-note">Глубина резкости: выбранный объект остаётся резким, объекты ближе/дальше размываются по depth texture.</p>
+
+          <label><input id="colorGradingToggle" type="checkbox" checked /> Color Grading LUT</label>
+          <p class="effect-note">LUT: меняет цветовую гамму кадра по готовой таблице соответствия цветов.</p>
+
+          <label><input id="animationToggle" type="checkbox" checked /> Анимация параметров</label>
+          <p class="effect-note">Во времени слегка меняются Bloom и Grain, чтобы показать анимацию интенсивности эффектов.</p>
+
+          <label><input id="modelMotionToggle" type="checkbox" checked /> Движение моделей</label>
+          <p class="effect-note">Включает/останавливает вращение 3D-моделей. На постобработку не влияет.</p>
+
+          <label><input id="adaptiveQualityToggle" type="checkbox" checked /> Адаптивное качество</label>
+          <p class="effect-note">Если FPS падает ниже порога, внутреннее разрешение FBO уменьшается, а при хорошем FPS возвращается назад.</p>
+        </div>
+
+        <div class="field">
+          <span>Фокус DOF</span>
+          <select id="focusObject">
+            <option value="Boulder">Boulder</option>
+            <option value="Snowman" selected>Snowman</option>
+            <option value="Stove">Stove</option>
+            <option value="Wall">Wall</option>
+          </select>
+          <p class="effect-note">Выбери объект: он будет в фокусе, остальные будут размываться сильнее, если отличаются по глубине.</p>
+        </div>
+
+        <div class="slider"><span>Bloom</span><input id="bloomStrength" type="range" min="0" max="2.8" step="0.01" value="1.20" /><b id="bloomStrengthValue">1.20</b></div>
+        <div class="slider"><span>Vignette</span><input id="vignetteStrength" type="range" min="0" max="1" step="0.01" value="0.42" /><b id="vignetteStrengthValue">0.42</b></div>
+        <div class="slider"><span>Grain</span><input id="grainStrength" type="range" min="0" max="0.35" step="0.01" value="0.07" /><b id="grainStrengthValue">0.07</b></div>
+        <div class="slider"><span>DOF</span><input id="dofStrength" type="range" min="0" max="4.0" step="0.01" value="2.20" /><b id="dofStrengthValue">2.20</b></div>
+        <div class="slider"><span>LUT</span><input id="colorGradingStrength" type="range" min="0" max="1" step="0.01" value="0.75" /><b id="colorGradingStrengthValue">0.75</b></div>
+        <div class="slider"><span>FPS load</span><input id="fpsLoad" type="range" min="0" max="35" step="1" value="0" /><b id="fpsLoadValue">0</b></div>
+        <p class="effect-note">FPS load — искусственная нагрузка в миллисекундах на кадр. Подними её, чтобы FPS упал и было видно работу адаптивного качества.</p>
+
+        <div class="info-grid">
+          <span>FPS</span><b id="fpsInfo">0</b>
+          <span>Quality</span><b id="qualityInfo">100%</b>
+          <span>FBO</span><b id="fboInfo">0×0</b>
+          <span>Фокус</span><b id="focusInfo">Snowman</b>
+          <span>Load</span><b id="loadInfo">0 ms</b>
+        </div>
+      </aside>
+    </main>
+
+    <script src="./index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Greenswamp Chat</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        swamp: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="bg-swamp-50 min-h-screen">
+    <nav class="bg-white shadow-sm border-b border-swamp-100">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a asp-controller="Home" asp-action="Index" class="flex items-center gap-2 no-underline">
+                <span class="text-2xl">🐸</span>
+                <span class="text-2xl font-bold text-swamp-600">Greenswamp Chat</span>
+            </a>
+
+            <div class="flex items-center gap-4">
+                <a asp-controller="Home" asp-action="Index" class="text-swamp-700 hover:text-swamp-900 font-medium">
+                    Chat
+                </a>
+
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    <span class="text-swamp-700 font-medium">
+                        @User.FindFirst("display_name")?.Value
+                    </span>
+
+                    <a href="/account/logout?returnUrl=@Context.Request.Path@Context.Request.QueryString"
+                       class="bg-slate-200 text-slate-900 px-4 py-2 rounded-full hover:bg-slate-300 font-semibold">
+                        Logout
+                    </a>
+                }
+                else
+                {
+                    <a href="/account/login?returnUrl=@Context.Request.Path@Context.Request.QueryString"
+                       class="text-swamp-700 hover:text-swamp-900 font-medium">
+                        Login
+                    </a>
+
+                    <a href="/account/register?returnUrl=@Context.Request.Path@Context.Request.QueryString"
+                       class="bg-swamp-500 text-white px-4 py-2 rounded-full hover:bg-swamp-600 font-semibold">
+                        Register
+                    </a>
+                }
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

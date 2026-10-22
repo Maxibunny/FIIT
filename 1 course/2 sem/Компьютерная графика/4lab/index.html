@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Лабораторная 4 — текстурирование</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="viewport-wrap">
+      <canvas id="glcanvas"></canvas>
+    </section>
+
+    <aside class="panel">
+      <h1>Лабораторная 4<br>Текстурирование</h1>
+      <p class="note">Ползунки цвета и материала влияют на кубики пьедестала и на модели сверху. Ползунок номера влияет только на номера пьедестала.</p>
+
+      <div class="control">
+        <div class="row"><label for="colorWeight">Вклад цвета</label><span id="colorWeightValue">1.00</span></div>
+        <input id="colorWeight" type="range" min="0" max="1" step="0.01" value="1" />
+        <small>0 — весь пьедестал чёрный, 1 — полный цвет.</small>
+      </div>
+
+      <div class="control">
+        <div class="row"><label for="materialWeight">Вклад материала</label><span id="materialWeightValue">1.00</span></div>
+        <input id="materialWeight" type="range" min="0" max="1" step="0.01" value="1" />
+        <small>0 — только цвет, 1 — материал полностью виден и окрашен цветом.</small>
+      </div>
+
+      <div class="control">
+        <div class="row"><label for="numberWeight">Вклад номера</label><span id="numberWeightValue">1.00</span></div>
+        <input id="numberWeight" type="range" min="0" max="1" step="0.01" value="1" />
+        <small>0 — номер скрыт, 1 — номер полностью виден.</small>
+      </div>
+
+      <label class="check"><input id="enableMaterialNumberMix" type="checkbox" /> Включить «Материал ↔ номер»</label>
+
+      <div class="control disabled" id="materialNumberMixBlock">
+        <div class="row"><label for="materialNumberMix">Материал ↔ номер</label><span id="materialNumberMixValue">0.50</span></div>
+        <input id="materialNumberMix" type="range" min="0" max="1" step="0.01" value="0.5" disabled />
+        <small>0 — только материал, номера пропадают. 0.5 — видно материал и номер. 1 — только номер, материал пропадает.</small>
+      </div>
+
+      <div class="control">
+        <div class="row"><label for="lightPower">Свет</label><span id="lightPowerValue">1.15</span></div>
+        <input id="lightPower" type="range" min="0.2" max="2" step="0.01" value="1.15" />
+      </div>
+
+      <label class="check"><input id="rotateScene" type="checkbox"/> Вращать сцену</label>
+    </aside>
+  </main>
+
+  <script src="./index.js"></script>
+</body>
+</html>

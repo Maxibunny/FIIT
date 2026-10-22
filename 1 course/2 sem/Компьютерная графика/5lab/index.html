@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bump mapping и Normal mapping — лабораторная</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <main class="layout">
+      <section class="work-area">
+        <canvas id="glcanvas"></canvas>
+        <div class="scene-labels">
+          <div><b>Апельсин</b><span>bump mapping по карте высот</span></div>
+          <div><b>Монеты</b><span>normal mapping по RGB-карте нормалей</span></div>
+        </div>
+      </section>
+
+      <aside class="controls" aria-label="Параметры лабораторной">
+        <header>
+          <h1>Рельефное текстурирование</h1>
+          <p>Слева — шар с текстурой апельсина: неровности кожуры создаёт рельефная карта высот. Справа — стопка монет: простая геометрия получает чеканный рельеф через normal mapping.</p>
+        </header>
+
+        <label>
+          <span>Сила bump mapping</span>
+          <input id="bumpStrength" type="range" min="0" max="3.2" step="0.05" value="1.85" />
+          <b id="bumpStrengthValue">1.85</b>
+        </label>
+
+        <label>
+          <span>Сила normal mapping</span>
+          <input id="normalStrength" type="range" min="0" max="2.6" step="0.05" value="1.35" />
+          <b id="normalStrengthValue">1.35</b>
+        </label>
+
+        <label>
+          <span>Блик Blinn-Phong</span>
+          <input id="specularStrength" type="range" min="0" max="1.3" step="0.05" value="0.65" />
+          <b id="specularStrengthValue">0.65</b>
+        </label>
+
+        <label>
+          <span>Общий свет везде</span>
+          <input id="globalLight" type="checkbox" checked />
+          <b id="globalLightValue">везде свет</b>
+        </label>
+
+        <label>
+          <span>Свет X</span>
+          <input id="lightX" type="range" min="-5" max="5" step="0.1" value="-2.7" />
+          <b id="lightXValue">-2.7</b>
+        </label>
+
+        <label>
+          <span>Свет Y</span>
+          <input id="lightY" type="range" min="0.5" max="6" step="0.1" value="3.7" />
+          <b id="lightYValue">3.7</b>
+        </label>
+
+        <label>
+          <span>Свет Z</span>
+          <input id="lightZ" type="range" min="1" max="7" step="0.1" value="4.8" />
+          <b id="lightZValue">4.8</b>
+        </label>
+
+        <label>
+          <span>Скорость вращения</span>
+          <input id="rotationSpeed" type="range" min="0" max="1.2" step="0.02" value="0.28" />
+          <b id="rotationSpeedValue">0.28</b>
+        </label>
+
+        <label>
+          <span>Интенсивность тени</span>
+          <input id="shadowStrength" type="range" min="0" max="0.65" step="0.01" value="0.34" />
+          <b id="shadowStrengthValue">0.34</b>
+        </label>
+      </aside>
+    </main>
+
+    <script src="./index.js"></script>
+  </body>
+</html>

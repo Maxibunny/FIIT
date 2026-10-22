@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WebGL — Пьедестал почёта</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Пьедестал почёта из 4 кубиков</h1>
+
+    <div class="info">
+      <p><b>Управление:</b></p>
+      <p><b>1</b> — вращение каждого кубика вокруг своей оси Y</p>
+      <p><b>2</b> — вращение всего пьедестала вокруг его центра</p>
+      <p>
+        <b>3</b> — вращение всего пьедестала вокруг глобальной оси Y (через
+        центр сцены)
+      </p>
+      <p><b>← / →</b> или <b>A / D</b> — поворот</p>
+      <p><b>R</b> — сброс</p>
+      <p id="modeText">Текущий режим: 1 — кубики вокруг своих центров</p>
+    </div>
+
+    <canvas id="glcanvas" width="900" height="560"></canvas>
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>

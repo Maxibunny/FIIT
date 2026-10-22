@@ -1,0 +1,13 @@
+{
+  "name": "webgl-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "serve ."
+  },
+  "dependencies": {
+    "gl-matrix": "^3.4.4",
+    "serve": "^14.2.1"
+  }
+}

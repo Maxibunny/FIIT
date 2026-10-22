@@ -1,0 +1,64 @@
+<div class="wrapper">
+  <h1>WebGL — Задание 1</h1>
+
+  <div class="block">
+    <h2>Квадрат</h2>
+    <canvas id="squareCanvas" width="320" height="320"></canvas>
+  </div>
+
+  <div class="block">
+    <h2>Треугольник</h2>
+    <canvas id="triangleCanvas" width="340" height="340"></canvas>
+  </div>
+
+  <div class="block">
+    <h2>Проверка, какие типы фигур можно использовать в WebGL</h2>
+
+    <div class="result-text">
+      <p>
+        <b>Поддерживаются в WebGL:</b> gl.POINTS, gl.LINES, gl.LINE_STRIP,
+        gl.LINE_LOOP, gl.TRIANGLES, gl.TRIANGLE_STRIP, gl.TRIANGLE_FAN
+      </p>
+      <p>
+        <b>Не поддерживаются в WebGL:</b> GL_POLYGON, GL_QUADS, GL_QUAD_STRIP
+      </p>
+    </div>
+
+    <div class="primitive-grid">
+      <div class="primitive-card">
+        <h3>gl.POINTS</h3>
+        <canvas id="p_points" width="220" height="160"></canvas>
+      </div>
+
+      <div class="primitive-card">
+        <h3>gl.LINES</h3>
+        <canvas id="p_lines" width="220" height="160"></canvas>
+      </div>
+
+      <div class="primitive-card">
+        <h3>gl.LINE_STRIP</h3>
+        <canvas id="p_line_strip" width="220" height="160"></canvas>
+      </div>
+
+      <div class="primitive-card">
+        <h3>gl.LINE_LOOP</h3>
+        <canvas id="p_line_loop" width="220" height="160"></canvas>
+      </div>
+
+      <div class="primitive-card">
+        <h3>gl.TRIANGLES</h3>
+        <canvas id="p_triangles" width="220" height="160"></canvas>
+      </div>
+
+      <div class="primitive-card">
+        <h3>gl.TRIANGLE_STRIP</h3>
+        <canvas id="p_triangle_strip" width="220" height="160"></canvas>
+      </div>
+
+      <div class="primitive-card">
+        <h3>gl.TRIANGLE_FAN</h3>
+        <canvas id="p_triangle_fan" width="220" height="160"></canvas>
+      </div>
+    </div>
+  </div>
+</div>

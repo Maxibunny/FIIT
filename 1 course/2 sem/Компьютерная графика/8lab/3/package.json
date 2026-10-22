@@ -1,0 +1,6 @@
+{
+  "name": "webgl-geometry-normals-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebGL2 adaptive LOD terrain and normal visualization. Run with Live Server."
+}
