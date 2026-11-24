@@ -1,0 +1,2 @@
+# Только для НЕобязательного блока Hugging Face
+transformers
