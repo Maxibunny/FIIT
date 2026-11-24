@@ -1,0 +1,1180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AndroidLayouts">
+    <shared>
+      <config />
+    </shared>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2744f63e-2b9b-4b9a-b59a-dda33969bb78" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Геймдиз/GameCraft.xlsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Геймдиз/Lecture Findings 1.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Геймдиз/Level Design and Storytelling.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Геймдиз/Level Design and Storytelling.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Геймдиз/Анализ жанра.xlsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Геймдиз/Отчет по игре.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Геймдиз/Отчет по игре.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Геймдиз/Планирование прототипа.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Геймдиз/Планирование прототипа.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Геймдиз/Ремейк и рескин игры.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Геймдиз/Ремейк и рескин игры.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КЗ/практика/lab00/test.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КЗ/практика/lab01/lab1.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КЗ/практика/lab02/lab2.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КЗ/практика/lab03/lab3.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КЗ/практика/lab04/lab4.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КЗ/практика/lab05/lab05.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КЗ/практика/lab06/lab6.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КЗ/практика/lab07/lab7.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КЗ/практика/lab08/lab8_cube.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab1/cp_lesson4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab2/spacex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab3/spaceXreact" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/App.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/__tests__/App.test.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/debug.keystore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/proguard-rules.pro" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/java/com/visualnovelapp/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/java/com/visualnovelapp/MainApplication.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/drawable/rn_edit_text_material.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/mipmap-hdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/mipmap-mdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/app/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/android/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/app.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/assets/images/backgrounds/background1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/assets/images/characters/char_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/assets/images/characters/char_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/assets/images/characters/char_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/babel.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/jest.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/metro.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/package-lock.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/КроссПлатф/практика/Lab5/VisualNovelApp/tsconfig.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/1lab/lab1.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/2lab/lab2.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/3lab/lab3.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/4lab/lab4.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/5lab/lab5.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/6lab/lab6.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/~$нк вопросов 25 ОТВЕТЫ.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/Задачи.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/МО подготовка.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/ПМИ задачки Mo.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/банк вопросов 25 ЗАДАЧИ выжимка.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/МО/банк вопросов 25 ОТВЕТЫ.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИР/НИР.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИР/НИР.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИР/Отзыв Симонов.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИС/1_преза.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИС/2_преза.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИС/ВКР_Презентация_Симонов.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИС/НИС.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИС/НИС.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИС/Симонов_журнал_1.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИС/Симонов_журнал_2.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИС/журнал_1.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/НИС/журнал_2.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Психология/Наши_внутренние_конфликты_Конструктивная_теория_невроза.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Психология/Эссе Симонов Максим.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Психология/Эссе Симонов Максим.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Психология/маквильямс-псих-диагностика.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/1 sem/Психология/мышление_экстроверта_и_интроверта.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/1lab/app/src/main/java/com/example/pigdicegame/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/2lab/src/main/kotlin/mmcs.assignment2/Main.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/2lab/src/main/kotlin/mmcs.assignment2/Matrix.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/2lab/src/main/kotlin/mmcs.assignment2/Tasks.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/androidTest/java/mmcs/assignment3_calculator/ExampleInstrumentedTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/java/mmcs/assignment3_calculator/view/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/java/mmcs/assignment3_calculator/viewmodel/Calculator.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/java/mmcs/assignment3_calculator/viewmodel/CalculatorViewModel.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/layout/activity_main.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/values-land/dimens.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/values-night/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/values-w1240dp/dimens.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/values-w600dp/dimens.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/values/colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/values/dimens.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/3lab/assignment3_the_calculator/app/src/test/java/mmcs/assignment3_calculator/ExampleUnitTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/androidTest/java/mmcs/assignment4_compose/ExampleInstrumentedTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/java/mmcs/assignment4_compose/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/java/mmcs/assignment4_compose/ui/theme/Color.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/java/mmcs/assignment4_compose/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/java/mmcs/assignment4_compose/ui/theme/Type.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/java/mmcs/assignment4_compose/viewmodel/Calculator.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/java/mmcs/assignment4_compose/viewmodel/CalculatorViewModel.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/drawable/ic_launcher_foreground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-anydpi/ic_launcher.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-anydpi/ic_launcher_round.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/values/colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/xml/backup_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/4lab/assignment4_android_compose/app/src/test/java/mmcs/assignment4_compose/ExampleUnitTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/androidTest/java/com/example/todolistapp/ExampleInstrumentedTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/java/com/example/todolistapp/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/java/com/example/todolistapp/TodoItem.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/java/com/example/todolistapp/TodoScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/java/com/example/todolistapp/ui/theme/Color.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/java/com/example/todolistapp/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/java/com/example/todolistapp/ui/theme/Type.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/drawable/ic_launcher_foreground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/values/colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/xml/backup_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/5lab/TodoListApp/app/src/test/java/com/example/todolistapp/ExampleUnitTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/androidTest/java/com/example/todolistapp/ExampleInstrumentedTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/java/com/example/todolistapp/AddItemScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/java/com/example/todolistapp/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/java/com/example/todolistapp/NavRoutes.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/java/com/example/todolistapp/TodoApp.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/java/com/example/todolistapp/TodoDetailScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/java/com/example/todolistapp/TodoItem.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/java/com/example/todolistapp/TodoListScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/java/com/example/todolistapp/ui/theme/Color.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/java/com/example/todolistapp/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/java/com/example/todolistapp/ui/theme/Type.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/drawable/ic_launcher_foreground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/values/colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/xml/backup_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/6lab/TodoListApp2/app/src/test/java/com/example/todolistapp/ExampleUnitTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/androidTest/java/com/example/todolistapp/ExampleInstrumentedTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/AddItemScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/NavRoutes.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/TodoApp.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/TodoDao.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/TodoDatabase.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/TodoDetailScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/TodoItem.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/TodoListScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/TodoViewModel.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/ui/theme/Color.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/java/com/example/todolistapp/ui/theme/Type.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/drawable/ic_launcher_foreground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/values/colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/xml/backup_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/7lab/TodoListApp3/app/src/test/java/com/example/todolistapp/ExampleUnitTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/androidTest/java/com/example/gutendexbooksapp/ExampleInstrumentedTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/model/BookDetailsDto.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/model/BookDto.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/model/BookSearchResponseDto.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/remote/OpenLibraryApi.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/remote/RetrofitInstance.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/repository/BooksRepository.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/navigation/AppNavGraph.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/network/ConnectivityObserver.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/ui/screens/BookDetailsScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/ui/screens/BookListScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/ui/state/BookDetailsUiState.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/ui/state/BookListUiState.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/viewmodel/BookDetailsViewModel.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/viewmodel/BookListViewModel.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/drawable/ic_launcher_foreground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/values/colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/xml/backup_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/8lab/OpenLibraryApp/app/src/test/java/com/example/gutendexbooksapp/ExampleUnitTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/androidTest/java/com/example/gutendexbooksapp/ExampleInstrumentedTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/local/AppDatabase.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/local/BookDao.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/local/BookEntity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/model/BookDetailsDto.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/model/BookDto.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/model/BookSearchResponseDto.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/remote/OpenLibraryApi.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/remote/RetrofitInstance.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/data/repository/BooksRepository.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/navigation/AppNavGraph.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/network/ConnectivityObserver.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/ui/screens/BookDetailsScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/ui/screens/BookListScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/ui/state/BookDetailsUiState.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/ui/state/BookListUiState.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/viewmodel/BookDetailsViewModel.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/viewmodel/BookDetailsViewModelFactory.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/viewmodel/BookListViewModel.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/java/com/example/openlibraryapp/viewmodel/BookListViewModelFactory.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/drawable/ic_launcher_foreground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/values/colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/xml/backup_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/OpenSystemMobileDevelopment/9lab/OpenLibraryApp/app/src/test/java/com/example/gutendexbooksapp/ExampleUnitTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/.idea/linker.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/src/main/java/org/example/linker/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/target/classes/org/example/linker/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/1lab/linker/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/.idea/linker.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/src/main/java/org/example/event_handling/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/target/classes/org/example/event_handling/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/2lab/event_handling/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/src/main/java/uiux/lab/App.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/src/main/java/uiux/lab/ColorCycle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/src/main/java/uiux/lab/DragData.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/src/main/java/uiux/lab/MainController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/src/main/java/uiux/lab/MovingShape.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/src/main/java/uiux/lab/ShapeFactory.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/3lab/2D_DnD/src/main/java/uiux/lab/ShapeType.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/4lab/3D/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/4lab/3D/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/4lab/3D/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/4lab/3D/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/4lab/3D/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/4lab/3D/src/main/java/uiux/lab/Dice3DApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/4lab/3D/src/main/java/uiux/lab/DiceMeshFactory.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/4lab/3D/src/main/java/uiux/lab/MainApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/4lab/3D/src/main/java/uiux/lab/TextureFactory.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/src/main/java/uiux/lab/MainApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/src/main/java/uiux/lab/TeacherNotebookView.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/src/main/java/uiux/lab/model/RecordType.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/src/main/java/uiux/lab/model/TeacherRecord.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/src/main/java/uiux/lab/storage/RecordStorage.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/src/main/java/uiux/lab/theme/AppTheme.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/src/main/java/uiux/lab/util/TimeUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/src/main/java/uiux/lab/view/UiFactory.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_data.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_02_21_25.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_02_21_26.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_02_21_28.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_02_21_30_25.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_02_21_30_26.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_02_21_30_37.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_02_21_32_44.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_02_21_32_45.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_02_21_32_46.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_12_48_37.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_12_49_24.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_12_50_21.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_12_51_32.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_12_51_33.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_12_51_34.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_12_51_51.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_13_09_54.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_13_25_02.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_13_25_58.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_13_26_12.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/indiv/teacher_notebook_saves/teacher_notebook_data_2026_05_04_14_32_07.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/Анализ UX.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/Анализ UX.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/Распространенные ошибки в дизайне.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/UI_UX/Распространенные ошибки в дизайне.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/0lab/test.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/1/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/1/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/1/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/1/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/2/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/2/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/2/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/2/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/3/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/3/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/3/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/1lab/3/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/2lab/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/2lab/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/2lab/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/2lab/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/3/README_Lighting_Lab.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/3/finalBaseMeshData.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/3/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/3/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/3/model2Data.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/3/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/3/snowmanData.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/3/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/3/Лекция 3.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/3/подготовка_к_защите_лекция_3_webgl_освещение.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/FinalBaseMesh.blend" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/FinalBaseMesh.blend1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/FinalBaseMesh.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/FinalBaseMesh.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/model2.blend" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/model2.blend1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/model2.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/model2.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/snowman.blend" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/snowman.blend1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/snowman.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/3lab/snowman.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/README.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/models/boulder/model.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/models/boulder/model.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/models/snowman/model.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/models/snowman/model.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/models/stove/model.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/models/stove/model.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/source_blend/FinalBaseMesh.blend" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/source_blend/model2.blend" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/source_blend/snowman.blend" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/textures/boulder.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/textures/ice.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/textures/number1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/textures/number2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/textures/number3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/textures/snowman.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/textures/stone.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/textures/stove.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/assets/textures/wood.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/4lab/Лекция 4.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/README.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/assets/brick_panel.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/assets/brick_panel.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/assets/coin_color_texture.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/assets/coin_normal_map.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/assets/coin_stack.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/assets/coin_stack.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/assets/orange.blend" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/assets/orange.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/assets/orange.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/assets/orange_color_texture.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/assets/orange_height_map.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/5lab/Лекция 5. Рельефное текстурирование.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/6lab/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/6lab/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/6lab/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/6lab/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/6lab/Лекция 6.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/README.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/assets/luts/teal_orange_lut_16.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/boulder/README.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/boulder/model.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/boulder/model.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/snowman/README.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/snowman/model.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/snowman/model.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/stove/README.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/stove/model.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/stove/model.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/wall/README.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/wall/brick_panel.mtl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/models/wall/brick_panel.obj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/Лекция 7.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/7lab/Лекция 8.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/1/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/1/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/1/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/1/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/2/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/2/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/2/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/2/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/3/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/3/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/3/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/3/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/8lab/Лекция 9.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/project/dancing_particles" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Компьютерная графика/Лекция 3а. Загрузка моделей.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИР/НИР.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИР/НИР.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/journal.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/НОВЫЙ отчет ПМИ преддипл _учебн-1.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/ПД/Симонов ПД преза общее.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/Рецензия/Бондаренко_Д_В_Статья.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/Рецензия/Крылов_матрицы_блочные.doc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/Рецензия/Рецензия_на_статью_Бондаренко.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/Рецензия/Рецензия_на_статью_Бондаренко.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/Рецензия/Рецензия_на_статью_Крылов_матрицы_как_Бондаренко.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/Рецензия/Рецензия_на_статью_Крылова.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/Рецензия/Шаблон как оформить рецензию.doc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/Статья/PC_Vision_article.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/Статья/PC_Vision_article_v2.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/Статья/Рецензия на статью «Разработка мобильной системы обработки изображений на основе Django-backend и Android-приложения».pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/НИС/Статья/Рецензия разработка мобильной системы.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/LabHttpServer.csproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/Program.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/logs/server.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/.NETCoreApp,Version=v9.0.AssemblyAttributes.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/LabHttpServer.AssemblyInfo.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/LabHttpServer.AssemblyInfoInputs.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/LabHttpServer.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/LabHttpServer.GlobalUsings.g.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/LabHttpServer.assets.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/LabHttpServer.csproj.CoreCompileInputs.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/LabHttpServer.csproj.FileListAbsolute.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/LabHttpServer.dll" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/LabHttpServer.genruntimeconfig.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/LabHttpServer.pdb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/apphost.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/ref/LabHttpServer.dll" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/Debug/net9.0/refint/LabHttpServer.dll" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/LabHttpServer.csproj.nuget.dgspec.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/LabHttpServer.csproj.nuget.g.props" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/LabHttpServer.csproj.nuget.g.targets" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/project.assets.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/obj/project.nuget.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/wwwroot/page.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/wwwroot/style/218.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/wwwroot/style/img-bottle.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/wwwroot/style/img-halftone.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/wwwroot/style/img-lg-horiz-border.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/wwwroot/style/img-lg-vert-border.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/wwwroot/style/img-look-right.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/wwwroot/style/img-lookup.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/wwwroot/style/img-pointer-guy.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/wwwroot/style/img-sprite.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/1lab/LabHttpServer/wwwroot/style/xtk3kmd.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/LabHttpServer.csproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/Program.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/bin/Debug/net9.0/LabHttpServer.deps.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/bin/Debug/net9.0/LabHttpServer.dll" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/bin/Debug/net9.0/LabHttpServer.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/bin/Debug/net9.0/LabHttpServer.pdb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/bin/Debug/net9.0/LabHttpServer.runtimeconfig.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/logs/server.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/.NETCoreApp,Version=v9.0.AssemblyAttributes.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/LabHttpServer.AssemblyInfo.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/LabHttpServer.AssemblyInfoInputs.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/LabHttpServer.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/LabHttpServer.GlobalUsings.g.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/LabHttpServer.assets.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/LabHttpServer.csproj.CoreCompileInputs.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/LabHttpServer.csproj.FileListAbsolute.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/LabHttpServer.dll" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/LabHttpServer.genruntimeconfig.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/LabHttpServer.pdb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/apphost.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/ref/LabHttpServer.dll" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/Debug/net9.0/refint/LabHttpServer.dll" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/LabHttpServer.csproj.nuget.dgspec.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/LabHttpServer.csproj.nuget.g.props" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/LabHttpServer.csproj.nuget.g.targets" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/project.assets.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/obj/project.nuget.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/wwwroot/page.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/wwwroot/style/218.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/wwwroot/style/img-bottle.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/wwwroot/style/img-halftone.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/wwwroot/style/img-lg-horiz-border.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/wwwroot/style/img-lg-vert-border.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/wwwroot/style/img-look-right.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/wwwroot/style/img-lookup.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/wwwroot/style/img-pointer-guy.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/wwwroot/style/img-sprite.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/2lab/AsyncHttpServer/wwwroot/style/xtk3kmd.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/3lab/greenswamp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/4lab/greenswamp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/5lab/greenswamp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/6lab/greenswamp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/7lab/greenswamp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Controllers/AccountController.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Controllers/HomeController.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Database/DatabaseInitializer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Database/GreenswampContext.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/GroupAccessor.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/GroupMessage.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/GroupMessageStore.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Hubs/ChatHub.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Models/Auth.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Models/ErrorViewModel.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Models/User.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Program.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Properties/launchSettings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/ViewModels/ChatPageViewModel.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/ViewModels/LoginViewModel.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/ViewModels/RegisterViewModel.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Views/Account/Login.cshtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Views/Account/Register.cshtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Views/Home/Index.cshtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Views/Home/Privacy.cshtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Views/Shared/Error.cshtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Views/Shared/_Layout.cshtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Views/Shared/_Layout.cshtml.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Views/Shared/_ValidationScriptsPartial.cshtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Views/_ViewImports.cshtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/Views/_ViewStart.cshtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/WebApp-SignalR2025.csproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/WebApp-SignalR2025.sln" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/appsettings.Development.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/appsettings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/data/Greenswamp.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/data/schema.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/data/seed.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/css/site.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/js/chat.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/js/site.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery-validation/LICENSE.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery-validation/dist/additional-methods.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery-validation/dist/additional-methods.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery-validation/dist/jquery.validate.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery/LICENSE.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery/dist/jquery.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery/dist/jquery.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/8lab/WebApp-SignalR2025/wwwroot/lib/jquery/dist/jquery.min.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/2 sem/Серверное программирование/indiv/greenswamp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/package-lock.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/App.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/Attributions.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/analytics.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/BottomNav.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/CalendarGrid.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/CategoryCatalog.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/DayDetails.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/DayView.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/DonutChart.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/EditTransaction.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/PeriodSelector.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/StatsSummary.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/SwipeableTransaction.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/WeekView.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/figma/ImageWithFallback.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/accordion.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/alert-dialog.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/alert.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/aspect-ratio.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/avatar.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/badge.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/breadcrumb.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/button.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/calendar.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/card.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/carousel.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/chart.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/checkbox.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/collapsible.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/command.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/context-menu.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/dialog.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/drawer.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/dropdown-menu.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/form.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/hover-card.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/input-otp.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/input.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/label.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/menubar.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/navigation-menu.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/pagination.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/popover.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/progress.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/radio-group.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/resizable.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/scroll-area.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/select.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/separator.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/sheet.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/sidebar.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/skeleton.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/slider.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/sonner.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/switch.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/table.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/tabs.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/textarea.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/toggle-group.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/toggle.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/tooltip.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/use-mobile.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/components/ui/utils.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/guidelines/Guidelines.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/index.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/main.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/styles/globals.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/src/types/index.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/Banking App UI/vite.config.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/proguard-rules.pro" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/androidTest/java/com/example/centrinvestfinancialcalendar/ExampleInstrumentedTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/java/com/example/centrinvestfinancialcalendar/App.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/java/com/example/centrinvestfinancialcalendar/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/java/com/example/centrinvestfinancialcalendar/ui/theme/Color.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/java/com/example/centrinvestfinancialcalendar/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/java/com/example/centrinvestfinancialcalendar/ui/theme/Type.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/values/colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/xml/backup_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/app/src/test/java/com/example/centrinvestfinancialcalendar/ExampleUnitTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/local.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/consumer-rules.pro" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/proguard-rules.pro" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/androidTest/java/com/example/sdk/ExampleInstrumentedTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/data/mapper/TransactionMapper.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/data/network/CalendarApi.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/data/network/RetrofitInstance.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/data/network/SupabaseAuthInterceptor.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/data/network/dto/FinancialCalendarDto.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/data/network/dto/RecurrenceRuleDto.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/data/network/dto/TransactionDto.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/data/repository/TransactionsRepositoryImpl.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/di/NetworkModule.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/di/RepositoryModule.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/domain/model/Category.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/domain/model/FinancialCalendarInput.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/domain/model/Recurrence.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/domain/model/RecurrenceRule.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/domain/model/Transaction.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/domain/repository/TransactionsRepository.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/domain/usecase/AddTransactionUseCase.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/domain/usecase/GetStatisticsUseCase.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/domain/usecase/GetTransactionsForMonthUseCase.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/hosttheme/CalendarHostTheme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/hosttheme/CalendarHostThemeManager.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/hosttheme/CalendarHostThemeMapper.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/hosttheme/CalendarHostThemeUsageExamples.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/CalendarUiState.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/CalendarViewModel.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/DayDetailedBottomSheet.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/FinancialCalendarThemeDemos.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/FinancialCalendarView.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/add/AddTransactionBottomSheet.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/add/AddTransactionCategorySection.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/add/AddTransactionCommonFields.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/add/AddTransactionConstants.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/add/AddTransactionPreviewCard.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/add/AddTransactionRecurringSection.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/add/AddTransactionUiState.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/bottomnav/BottomNavigationBar.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/calendar/DayCalendarGrid.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/calendar/MonthCalendarGrid.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/calendar/WeekCalendarGrid.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/components/CalendarHeader.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/components/CustomThemeListItem.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/components/PeriodAnalyticsSheet.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/components/PeriodPickerOverlay.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/components/ThemePickerBottomSheet.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/components/TransactionItem.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/components/ViewModeTabs.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/models/CustomCalendarTheme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/models/MockTransactions.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/models/ThemeCustomizationMode.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/models/ThemePickerItem.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/models/ThemeSelection.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/models/ViewModeTab.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/statistics/DonutChartWithStats.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/statistics/FormatUtils.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/statistics/StatsCategoryList.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/statistics/StatsModels.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/statistics/StatsSummaryBlock.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/ColorPickerBottomSheet.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/FullThemeEditorScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/IconPickerBottomSheet.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/PartialThemeEditorScreen.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/ThemeColorField.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/ThemeCreationModeSheet.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/ThemeEditorDraft.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/ThemeEditorValidation.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/ThemeIconField.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/ThemePreviewCard.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/ThemeTypographyField.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/themeeditor/TypographyPickerBottomSheet.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/transactions/AllTransactionsHeader.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/transactions/SwipeableTransactionItem.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/transactions/TransactionItem.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/transactions/TransactionModels.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/presentation/utils/AutoSizeText.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/sdk/CalendarConfig.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/sdk/CalendarEventListener.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/sdk/CalendarSdk.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/sdk/CalendarSdkUsageExamples.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/sdk/CalendarThemeExamples.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/sdk/CalendarThemeStorage.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/sdk/CalendarWidgetUsageExamples.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/sdk/widget/CalendarXmlThemeParser.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/sdk/widget/FinancialCalendarWidget.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/sdk/widget/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/ui/theme/Color.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/ui/theme/Icons.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/ui/theme/Typography.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/utils/ContextExt.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/java/com/example/sdk/utils/DateFormatExt.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/res/drawable/calendar.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/res/drawable/chevron_left.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/res/drawable/chevron_right.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/res/drawable/ic_day.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/res/drawable/ic_month.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/res/drawable/ic_week.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/res/drawable/plus.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/res/values/attrs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/sdk/src/test/java/com/example/sdk/ExampleUnitTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/CentrInvestFinancialCalendar/settings.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/design-kit/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/design-kit/colors-and-typography.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/design-kit/components.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/design-kit/screens.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Financial Calendar Sdk Full Documentation.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Кейс банка «Центр-инвест».pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 03.12.2025.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 03.12.2025.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 04.02.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 04.02.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 04.03.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 04.03.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 10.04.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 10.04.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 10.12.2025.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 10.12.2025.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 11.02.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 11.02.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 12.11.2025.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 12.11.2025.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 13.03.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 13.03.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 15.05.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 15.05.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 17.04.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 17.04.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 17.12.2025.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 17.12.2025.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 18.02.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 18.02.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 20.03.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 20.03.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 24.04.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 24.04.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 25.02.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 25.02.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 27.03.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 27.03.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 8.05.2026.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет 8.05.2026.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчет.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчёт проектная 2.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчёт проектная 2.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчёт проектная.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Отчёт проектная.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/Подписанный отчет.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Отчет/ФОРМА ОТЧЕТА.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Презентация ПД.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Презентация для кейса МБ - финал.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Симонов ПД преза общее.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Симонов ПД преза.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/Симонов ПД преза.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/ЦентрИнвестПрезентация ПД.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../1 course/PD_Android/ПД/ЦентрИнвестПрезентация ПДПрезентация ПД.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[DeviceId(pluginId=LocalEmulator, isTemplate=false, identifier=path=C:\Users\MaxSimonov\.android\avd\Pixel_8.avd)]" />
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="MoodAtlas" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Maxibunny&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Maxibunny/FIIT.git&quot;,
+    &quot;accountId&quot;: &quot;a78e9000-ef6e-41bf-b3e3-a28df54cf312&quot;
+  }
+}</component>
+  <component name="GradleScriptDefinitionsStorage" workingDir="$PROJECT_DIR$" gradleHome="C:\Users\MaxSimonov\.gradle\wrapper\dists\gradle-8.13-bin\5xuhj0ry160q40clulazy9h7d\gradle-8.13" javaHome="C:\Program Files\Android\Android Studio\jbr" gradleVersion="8.13" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3KxV8050CZlnhKrnVa4muDZohDp" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Android App.app.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Mehmat/FIIT/2 course/1 sem/IT_Effect/MoodAtlas&quot;,
+    &quot;memory.settings.postsync.last.time.stamp&quot;: &quot;1792779046456&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="app" type="AndroidRunConfigurationType" factoryName="Android App" activateToolWindowBeforeRun="false">
+      <module name="MoodAtlas.app" />
+      <option name="ANDROID_RUN_CONFIGURATION_SCHEMA_VERSION" value="1" />
+      <option name="DEPLOY" value="true" />
+      <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
+      <option name="DEPLOY_AS_INSTANT" value="false" />
+      <option name="ARTIFACT_NAME" value="" />
+      <option name="PM_INSTALL_OPTIONS" value="" />
+      <option name="ALL_USERS" value="false" />
+      <option name="ALWAYS_INSTALL_WITH_PM" value="false" />
+      <option name="ALLOW_ASSUME_VERIFIED" value="false" />
+      <option name="CLEAR_APP_STORAGE" value="false" />
+      <option name="DYNAMIC_FEATURES_DISABLED_LIST" value="" />
+      <option name="ACTIVITY_EXTRA_FLAGS" value="" />
+      <option name="MODE" value="default_activity" />
+      <option name="RESTORE_ENABLED" value="false" />
+      <option name="RESTORE_FILE" value="" />
+      <option name="RESTORE_FRESH_INSTALL_ONLY" value="false" />
+      <option name="CLEAR_LOGCAT" value="false" />
+      <option name="SHOW_LOGCAT_AUTOMATICALLY" value="false" />
+      <option name="TARGET_SELECTION_MODE" value="DEVICE_AND_SNAPSHOT_COMBO_BOX" />
+      <option name="SELECTED_CLOUD_MATRIX_CONFIGURATION_ID" value="-1" />
+      <option name="SELECTED_CLOUD_MATRIX_PROJECT_ID" value="" />
+      <option name="DEBUGGER_TYPE" value="Auto" />
+      <Auto>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Auto>
+      <Hybrid>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Hybrid>
+      <Java>
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Java>
+      <Native>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Native>
+      <Profilers>
+        <option name="ADVANCED_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_CONFIGURATION_NAME" value="Java/Kotlin Method Sample (legacy)" />
+        <option name="STARTUP_NATIVE_MEMORY_PROFILING_ENABLED" value="false" />
+        <option name="NATIVE_MEMORY_SAMPLE_RATE_BYTES" value="2048" />
+      </Profilers>
+      <option name="DEEP_LINK" value="" />
+      <option name="ACTIVITY" value="" />
+      <option name="ACTIVITY_CLASS" value="" />
+      <option name="SEARCH_ACTIVITY_IN_GLOBAL_SCOPE" value="false" />
+      <option name="SKIP_ACTIVITY_VALIDATION" value="false" />
+      <method v="2">
+        <option name="Android.Gradle.BeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2744f63e-2b9b-4b9a-b59a-dda33969bb78" name="Changes" comment="" />
+      <created>1792499042834</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792499042834</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="play_dynamic_filters_status">
+    <option name="appIdToCheckInfo">
+      <map>
+        <entry key="ru.moodatlas">
+          <value>
+            <CheckInfo lastCheckTimestamp="1792827234507" />
+          </value>
+        </entry>
+        <entry key="ru.moodatlas.test">
+          <value>
+            <CheckInfo lastCheckTimestamp="1792827234505" />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

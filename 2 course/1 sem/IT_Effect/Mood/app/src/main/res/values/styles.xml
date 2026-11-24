@@ -1,0 +1,1 @@
+<resources><style name="Theme.MoodAtlas" parent="android:style/Theme.Material.Light.NoActionBar"><item name="android:statusBarColor">#F5F7F4</item><item name="android:navigationBarColor">#F5F7F4</item><item name="android:windowLightStatusBar">true</item></style></resources>

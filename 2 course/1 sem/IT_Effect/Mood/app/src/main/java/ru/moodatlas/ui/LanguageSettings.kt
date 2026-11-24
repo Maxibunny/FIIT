@@ -1,0 +1,192 @@
+package ru.moodatlas.ui
+
+// Несекретные параметры оформления и частичный словарь перевода интерфейса. Содержимое записей здесь не хранится.
+
+import android.content.Context
+import androidx.compose.runtime.*
+
+/** Сохраняет язык и тему интерфейса отдельно от зашифрованных записей; перевод пока частичный. */
+object UiPreferences {
+    val language = mutableStateOf("ru")
+    val theme = mutableStateOf("system") 
+    /** При запуске читает язык и тему из приватных настроек. */
+    fun load(context: Context) {
+        val pref = context.getSharedPreferences("interface_prefs", Context.MODE_PRIVATE)
+        language.value = pref.getString("language", "ru") ?: "ru"
+        theme.value = pref.getString("theme", "system") ?: "system"
+    }
+    /** Сохраняет код языка и обновляет реактивное Compose-состояние. */
+    fun setLanguage(context: Context, value: String) {
+        require(value in setOf("ru", "en"))
+        language.value = value
+        context.getSharedPreferences("interface_prefs", Context.MODE_PRIVATE).edit().putString("language", value).apply()
+    }
+    /** Сохраняет режим оформления: системный, светлый либо тёмный. */
+    fun setTheme(context: Context, value: String) {
+        require(value in setOf("system", "light", "dark"))
+        theme.value = value
+        context.getSharedPreferences("interface_prefs", Context.MODE_PRIVATE).edit().putString("theme", value).apply()
+    }
+}
+
+private val translated = mapOf(
+    "Записи" to "Entries",
+    "Календарь" to "Calendar",
+    "Итоги" to "Insights",
+    "Настройки" to "Settings",
+    "Запись" to "Entry",
+    "Записи за день" to "Entries for the day",
+    "Итоги месяца" to "Monthly insights",
+    "Приватность" to "Privacy",
+    "Мой дневник" to "My journal",
+    "Всё остаётся на этом устройстве" to "Everything stays on this device",
+    "Новая запись" to "New entry",
+    "Заблокировать дневник" to "Lock journal",
+    "Место для ваших мыслей" to "A space for your thoughts",
+    "Как вы себя чувствуете сегодня? Запишите пару строк — только для себя." to "How are you feeling today? Write a few lines, just for yourself.",
+    "Найти запись на любом языке" to "Search in any language",
+    "Все" to "All",
+    "Хорошо" to "Good",
+    "Ровно" to "Neutral",
+    "Плохо" to "Bad",
+    "Все теги" to "All tags",
+    "Записей не найдено" to "No entries found",
+    "Создайте первую запись или измените фильтр" to "Write your first entry or change filters",
+    "Фото прикреплено" to "Photo attached",
+    "Удалить" to "Delete",
+    "Заполните календарь, чтобы увидеть динамику, настроение и активность." to "Add journal entries to see how things change over time.",
+    "За этот месяц пока нет записей" to "No entries this month",
+    "Выберите дату на календаре" to "Select a date in the calendar",
+    "Нажмите на дату, чтобы посмотреть записи или добавить новую" to "Tap a date to view or add entries",
+    "Ваш месяц в цифрах" to "Your month in numbers",
+    "Записей" to "Entries",
+    "Дней с записями" to "Active days",
+    "Серия дней" to "Day streak",
+    "В этом месяце ещё нет записей" to "No entries this month",
+    "Создать запись" to "Create entry",
+    "Баланс настроений" to "Mood balance",
+    "Привычка вести дневник" to "Journaling habit",
+    "Заметные дни" to "Notable days",
+    "Текущая неделя (пн–вс)" to "Current week (Mon–Sun)",
+    "Динамика за месяц" to "Monthly trend",
+    "Нет записей для построения графика" to "No data to plot",
+    "Верх = позитивно · середина = нейтрально · низ = негативно" to "Top = positive · middle = neutral · bottom = negative",
+    "Редактирование" to "Edit entry",
+    "Другую дату можно выбрать в календаре" to "Choose another date in the calendar",
+    "Как прошёл ваш день?" to "How was your day?",
+    "Напишите несколько предложений на русском или английском…" to "Write a few sentences in Russian or English…",
+    "Настроение" to "Mood",
+    "Анализируем на устройстве…" to "Analyzing on device…",
+    "Вы выбрали настроение вручную" to "You selected the mood manually",
+    "Настроение определено автоматически" to "Mood was detected automatically",
+    "Определить по тексту заново" to "Analyze text again",
+    "Фото на память" to "Photo",
+    "До одной фотографии, хранится зашифрованной" to "One encrypted photo per entry",
+    "Выбрать фото" to "Choose photo",
+    "Заменить фото" to "Replace photo",
+    "Убрать фото" to "Remove photo",
+    "Сохранение…" to "Saving…",
+    "Добавить запись" to "Add entry",
+    "Сохранить изменения" to "Save changes",
+    "Теги" to "Tags",
+    "Выберите подходящие или создайте свой — вводить их каждый раз не нужно" to "Tap a tag or create one, then reuse it anytime",
+    "Создать свой тег" to "Create tag",
+    "Новый тег" to "New tag",
+    "Название" to "Name",
+    "Например, прогулка" to "For example, walking",
+    "Выберите эмодзи" to "Choose emoji",
+    "Создать" to "Create",
+    "Отмена" to "Cancel",
+    "Изменить PIN" to "Change PIN",
+    "Выйти и заблокировать дневник" to "Log out and lock journal",
+    "Биометрия" to "Biometrics",
+    "Настроить отпечаток" to "Set up fingerprint",
+    "Открыть настройки отпечатка" to "Fingerprint settings",
+    "Локальная модель" to "On-device model",
+    "Напоминание" to "Reminder",
+    "Показать тестовое уведомление сейчас" to "Show a test notification now",
+    "Тест производительности" to "Performance test",
+    "Создать резервную копию" to "Create backup",
+    "Восстановить из копии" to "Restore from backup",
+    "Показать пароль" to "Show password",
+    "Выбрать архив" to "Choose backup file",
+    "Выбрать место сохранения" to "Choose file location",
+    "Парольная фраза архива" to "Backup passphrase",
+    "Повторите парольную фразу" to "Repeat passphrase",
+    "Придумайте парольную фразу" to "Create a passphrase",
+    "Пока пусто" to "Nothing yet",
+    "Добавьте воспоминание или вернитесь в календарь" to "Add an entry or return to the calendar",
+    "Все записи за выбранный день" to "All entries for this day",
+    "Добавить ещё запись" to "Add another entry",
+    "Текущий PIN" to "Current PIN",
+    "Новый PIN" to "New PIN",
+    "Повторите новый PIN" to "Repeat new PIN",
+    "Сохранить" to "Save",
+    "Да" to "Yes",
+    "Нет" to "No",
+    "Семья" to "Family",
+    "Настроена" to "Configured",
+    "Не настроена" to "Not configured",
+    "Пол" to "Gender",
+    "6 цифр" to "6 digits",
+    "Баланс настроений" to "Mood distribution",
+    "Далее" to "Next",
+    "Введите PIN MoodAtlas. Ваши записи хранятся на этом устройстве." to "Enter your MoodAtlas PIN. Your entries stay on this device.",
+    "Войти по биометрии" to "Use biometrics",
+    "Сменить PIN приложения" to "Change app PIN",
+    "Время напоминания (WorkManager может задержать уведомление)" to "Reminder time (Android may delay notifications)",
+    "Настроение по дням недели" to "Mood by weekday",
+    "Теги и настроение" to "Mood by tag",
+    "Зелёный = доля позитивных записей за соответствующий день недели." to "Green shows the share of positive entries for that weekday.",
+    "Сравнение количества записей, а не медицинского состояния." to "Comparison of journal activity, not a medical indicator.",
+    "Создать дневник" to "Create journal",
+    "Подтвердить прежний доступ" to "Confirm previous access",
+    "На телефоне найден дневник предыдущей версии. Сначала подтвердите прежнюю системную блокировку Android — записи останутся в безопасности." to "A journal from an older version was found. First confirm your old Android screen lock to keep entries protected.",
+    "Не забывайте PIN. Для переноса на новый телефон предусмотрен зашифрованный архив." to "Remember your PIN. Use an encrypted backup to move to another phone.",
+    "Отпечаток не настроен или недоступен. Войдите по PIN, затем откройте «Настройки» → «Биометрия»." to "Fingerprint is not set up or unavailable. Sign in with PIN, then open Settings → Biometrics.",
+    "Изменить первый PIN" to "Change first PIN",
+    "Данные дневника не меняются при переключении языка и темы." to "Your journal entries are unaffected by language or theme changes.",
+    "Тема оформления" to "Appearance",
+    "Язык и оформление" to "Language & appearance",
+    "Системная" to "System",
+    "Светлая" to "Light",
+    "Тёмная" to "Dark",
+    "Управление тегами" to "Manage tags",
+    "Теги пока не созданы" to "No saved tags yet",
+    "Изменить тег" to "Edit tag",
+    "Удалить тег?" to "Delete tag?",
+    "Тег будет удалён и отвязан от существующих записей. Тексты и фотографии останутся." to "The tag will be removed from your saved entries. Text and photos will remain.",
+    "Удалить черновик?" to "Discard draft?",
+    "Несохранённый текст и выбранное фото будут удалены." to "Unsaved text and the selected photo will be deleted.",
+    "Тест производительности" to "Performance test",
+    "Добавляет 1000 тестовых записей с тегом benchmark и измеряет время вставки и SQL-агрегации. Используйте на тестовом устройстве." to "Creates 1,000 sample entries and measures insertion and SQL aggregation time. Use on a test device.",
+    "Создать 1000 записей и измерить" to "Create 1,000 sample entries & measure",
+    "Удалить демонстрационные записи" to "Remove demo entries",
+    "Часы" to "Hours",
+    "Минуты" to "Minutes",
+    "Сохранить расписание" to "Save reminder schedule",
+    "Уведомление позволяет быстро записать текст без открытия приложения." to "You can write an entry directly from the notification.",
+    "Оценки основаны на записях, а не на медицинских показателях." to "Scores reflect journal entries, not medical measurements.",
+    "Импорт заменяет текущий дневник. Потребуются файл архива и парольная фраза." to "Import replaces your current journal. You need the backup file and its passphrase.",
+    "Понимаю, что восстановление заменит мои текущие записи. Перед продолжением я сохранил нужные данные." to "I understand that restoring replaces my current entries. I have backed up everything I need.",
+    "Парольные фразы не совпадают (минимум 8 символов)." to "Passphrases do not match (minimum 8 characters).",
+    "Забытый пароль восстановить нельзя. Храните его отдельно от файла архива." to "A forgotten passphrase cannot be recovered. Store it separately from the backup.",
+    "Забытый пароль восстановить нельзя. Все операции выполняются без интернета." to "A forgotten passphrase cannot be recovered. No network is used.",
+    "Лёгкая модель по признакам слов. При проблеме ONNX используется офлайн-резерв; его результат не выдаётся за ONNX. Не медицинская диагностика." to "Lightweight word-feature model. If ONNX fails, a labeled offline fallback runs instead. Not a medical diagnosis.",
+    "Нет разрешения INTERNET. База SQLCipher, ключ обёрнут Android Keystore (AES-GCM). Фото зашифрованы отдельно." to "No INTERNET permission. SQLCipher database with a Keystore-wrapped key (AES-GCM); photos separately encrypted.",
+    "Скриншоты и содержимое окна недоступны в списке последних приложений (FLAG_SECURE)." to "Screenshots and recent-app previews are blocked using FLAG_SECURE.",
+    "PIN MoodAtlas останется доступным. Для отпечатка Android может попросить установить отдельный системный PIN." to "The MoodAtlas PIN stays available. Android may require a separate system PIN for fingerprints.",
+    "Эмулятор: после регистрации откройте ⋮ → Fingerprint → Finger 1 → Touch Sensor." to "Emulator: after enrollment open ⋮ → Fingerprint → Finger 1 → Touch Sensor.",
+    "Вход: локальный PIN MoodAtlas (6 цифр), при наличии — биометрия Android. PIN не хранится в открытом виде; его проверяет HMAC-ключ Android Keystore. 5 ошибок — пауза 30 секунд." to "Sign in using a 6-digit app PIN or Android biometrics. PIN is not stored in plaintext; Keystore HMAC verifies it. Five failures trigger a 30-second pause.",
+    "Повторный вход — по PIN или биометрии. Записи остаются зашифрованными на телефоне." to "Sign in again using PIN or biometrics. Entries remain encrypted on your phone.",
+    "Время инференса" to "Inference time",
+    "Сохранить записи, фотографии и теги в один зашифрованный файл .mae." to "Save entries, photos and tags into one encrypted .mae file.",
+    "Оценка" to "Score",
+    "Все записи за выбранный день" to "All entries for the selected day",
+    "Авиарежим: приложение работает полностью офлайн" to "Airplane mode: the app works entirely offline",
+    "Верх = позитивно · середина = нейтрально · низ = негативно" to "Top = positive · middle = neutral · bottom = negative",
+
+)
+@Composable
+/** Находит английский вариант русской строки в словаре, иначе оставляет исходную русскую строку. */
+fun tr(russian: String): String = if (UiPreferences.language.value == "en") translated[russian] ?: russian else russian

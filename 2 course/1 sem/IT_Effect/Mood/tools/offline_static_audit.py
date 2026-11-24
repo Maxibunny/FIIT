@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Fast dependency-free source audit. NOT an Android build/test substitute."""
+from pathlib import Path
+import re
+import xml.etree.ElementTree as ET
+root=Path(__file__).resolve().parents[1]
+def read(relative): return (root/relative).read_text(encoding='utf-8')
+checks=[]
+def ok(name, condition):
+    checks.append((name,bool(condition)))
+    print(('PASS' if condition else 'FAIL')+' '+name)
+app=read('app/build.gradle.kts')
+man=ET.fromstring(read('app/src/main/AndroidManifest.xml'))
+android='{http://schemas.android.com/apk/res/android}'
+permissions=[node.get(android+'name') for node in man.findall('uses-permission')]
+ok('SDK 36 + SQLCipher 4.19.1', 'compileSdk = 36' in app and 'sqlcipher-android:4.19.1' in app)
+ok('No INTERNET in source manifest', 'android.permission.INTERNET' not in permissions)
+ok('ONNX model is bundled', (root/'app/src/main/assets/mood.onnx').stat().st_size > 100)
+ok('Bilingual vocabulary has 188 features', len(read('app/src/main/assets/vocab.txt').splitlines())==188)
+model=read('app/src/main/java/ru/moodatlas/ml/RussianMoodModel.kt')
+ok('Inference runs off main thread', 'withContext(Dispatchers.Default)' in model and 'session.run(' in model)
+ok('ONNX failure cannot block saving', 'onnxUnavailable = true' in model and 'Prediction(fallback(text)' in model)
+ok('RU/EN tokenizer', '[a-zа-яё]+' in model)
+
+vault=read('app/src/main/java/ru/moodatlas/security/LocalVault.kt')
+ok('Database encrypted with Keystore wrapper', 'AndroidKeyStore' in vault and 'SupportOpenHelperFactory(' in vault and 'AES/GCM/NoPadding' in vault)
+ok('FLAG_SECURE present', 'FLAG_SECURE' in read('app/src/main/java/ru/moodatlas/MainActivity.kt'))
+pin = read('app/src/main/java/ru/moodatlas/security/PinGate.kt')
+ok('Keystore-backed PIN HMAC + lockout', 'AndroidKeyStore' in pin and 'HmacSHA256' in pin and 'blocked_until' in pin)
+ok('Existing data needs legacy credential before PIN setup', 'existingDiaryNeedsMigration' in pin and 'legacySetupRequired' in read('app/src/main/java/ru/moodatlas/ui/DiaryViewModel.kt'))
+ok('Local PIN login runs on IO thread', 'pinGate.verify(pin)' in read('app/src/main/java/ru/moodatlas/ui/DiaryViewModel.kt') and 'Dispatchers.IO' in read('app/src/main/java/ru/moodatlas/ui/DiaryViewModel.kt'))
+access=read('app/src/main/java/ru/moodatlas/ui/AccessScreen.kt')
+ok('PIN screen + registration exist', 'AccessScreen' in read('app/src/main/java/ru/moodatlas/ui/MoodApp.kt') and 'Создать дневник' in access and 'signInWithPin' in access)
+ok('Status bar inset and keyboard resize present', 'windowInsetsPadding(WindowInsets.statusBars)' in read('app/src/main/java/ru/moodatlas/ui/MoodApp.kt') and 'imePadding()' in access and 'imePadding()' in read('app/src/main/java/ru/moodatlas/ui/Editor.kt'))
+ok('Delayed PIN verification cannot unlock in background', 'epoch == authenticationEpoch' in read('app/src/main/java/ru/moodatlas/ui/DiaryViewModel.kt'))
+main=read('app/src/main/java/ru/moodatlas/MainActivity.kt')
+ok('Bitmap import for JPEG compression (regression)', 'import android.graphics.Bitmap\n' in main and 'Bitmap.CompressFormat.JPEG' in main)
+ok('EXIF orientation correction is present', 'ExifInterface' in main and 'Matrix().apply' in main)
+ui=read('app/src/main/java/ru/moodatlas/ui/MoodApp.kt')
+editor=read('app/src/main/java/ru/moodatlas/ui/Editor.kt')
+ok('Thumbnail decoding runs on Default dispatcher', 'withContext(Dispatchers.Default)' in editor and 'decodeByteArray' in editor)
+db=read('app/src/main/java/ru/moodatlas/data/DiaryDatabase.kt')
+ok('SQL aggregates + non-destructive migrations', 'GROUP BY day' in db and 'MIGRATION_1_2' in db and 'MIGRATION_2_3' in db)
+ok('Reusable tag entity stored in Room', 'saved_tags' in db and 'observeSavedTags' in db)
+ok('Default+custom tags preserved', 'dao.insertSavedTags(TagCatalog.initial)' in read('app/src/main/java/ru/moodatlas/data/DiaryRepository.kt') and 'dao.insertSavedTags(legacy)' in read('app/src/main/java/ru/moodatlas/data/DiaryRepository.kt'))
+settings=read('app/src/main/java/ru/moodatlas/ui/SettingsScreen.kt')
+ok('Tag creation dialog and selectors', 'SavedTagSelector' in editor and 'Создать свой тег' in editor and 'createCatalogTag' in settings and 'creatingTag' in settings)
+ok('Backup carries tag labels and emoji', 'savedTags' in read('app/src/main/java/ru/moodatlas/data/DiaryRepository.kt'))
+
+rem=read('app/src/main/java/ru/moodatlas/reminder/Reminder.kt')
+ok('Direct reply notification', 'RemoteInput' in rem and 'QuickReplyReceiver' in rem)
+unit=read('app/src/test/java/ru/moodatlas/MoodLogicTest.kt')
+ok('At least five unit tests defined',len(re.findall(r'@Test\s+fun ',unit))>=5)
+ok('Instrumented migration test defined', 'preservesVersionOneEntry' in read('app/src/androidTest/java/ru/moodatlas/DiaryMigrationTest.kt'))
+ok('Separate Room insert and update for calendar entries', 'suspend fun insertNew' in db and 'suspend fun updateExisting' in db)
+ok('Date-specific query independent from filters', 'fun observeDay(day: String)' in db)
+ok('Month activity computed by SQL', 'COUNT(DISTINCT day)' in db)
+repo=read('app/src/main/java/ru/moodatlas/data/DiaryRepository.kt')
+ok('No ambiguous upsert when saving a draft', 'dao.insertNew(new)' in repo and 'dao.updateExisting(new)' in repo)
+ok('Saved tags match imported archive', 'dao.deleteSavedTags()' in repo)
+calendar=read('app/src/main/java/ru/moodatlas/ui/CalendarScreen.kt')
+ok('Calendar opens existing day', 'vm.openDay(dayString)' in calendar and 'DayScreen(vm)' in ui)
+ok('Manual lock action exists', 'vm::signOut' in ui and 'fun signOut()' in read('app/src/main/java/ru/moodatlas/ui/DiaryViewModel.kt'))
+ok('Photos deferred until auth', 'deferredPhoto' in main and 'attachSelectedPhoto' in main)
+ok('Day CRUD instrumentation', 'addTwoEntriesEditOneWithoutTouchingOther' in read('app/src/androidTest/java/ru/moodatlas/MultipleEntriesDayTest.kt'))
+ok('No compiled APK bundled',not any(root.rglob('*.apk')))
+print(f'{sum(x for _,x in checks)}/{len(checks)} static checks passed')
+raise SystemExit(0 if all(x for _,x in checks) else 1)

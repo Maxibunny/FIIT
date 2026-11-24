@@ -1,0 +1,24 @@
+#!/bin/sh
+# Minimal bootstrap for a clean checkout: downloads the *official*, SHA-256
+# verified Gradle 8.13 wrapper JAR, then delegates to GradleWrapperMain.
+# After first invocation the project has an ordinary Gradle wrapper JAR.
+set -eu
+APP_HOME=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+JAR="$APP_HOME/gradle/wrapper/gradle-wrapper.jar"
+URL="https://services.gradle.org/distributions/gradle-8.13-wrapper.jar"
+if [ ! -f "$JAR" ]; then
+  command -v curl >/dev/null 2>&1 || { echo 'Install curl or generate a standard Gradle wrapper.' >&2; exit 1; }
+  TMP="$JAR.download"
+  trap 'rm -f "$TMP" "$TMP.sha256"' EXIT HUP INT TERM
+  curl --fail --location --silent --show-error "$URL" --output "$TMP"
+  curl --fail --location --silent --show-error "$URL.sha256" --output "$TMP.sha256"
+  if command -v sha256sum >/dev/null 2>&1; then
+    printf '%s  %s\n' "$(cat "$TMP.sha256" | tr -d '\r\n')" "$TMP" | sha256sum -c - >/dev/null
+  else
+    ACTUAL=$(shasum -a 256 "$TMP" | awk '{print $1}')
+    EXPECTED=$(cat "$TMP.sha256" | tr -d '\r\n')
+    [ "$ACTUAL" = "$EXPECTED" ] || { echo 'Wrapper checksum mismatch' >&2; exit 1; }
+  fi
+  mv "$TMP" "$JAR"
+fi
+exec java -classpath "$JAR" org.gradle.wrapper.GradleWrapperMain "$@"
