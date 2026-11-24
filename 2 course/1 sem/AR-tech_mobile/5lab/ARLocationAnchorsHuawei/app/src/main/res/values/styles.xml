@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.ARLocationAnchors" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#80CBC4</item>
+        <item name="android:navigationBarColor">#101317</item>
+        <item name="android:statusBarColor">#101317</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

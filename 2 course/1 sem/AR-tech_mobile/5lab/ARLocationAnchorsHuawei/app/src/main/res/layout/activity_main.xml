@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#08151B" tools:context=".MainActivity">
+
+    <!-- Stage 1: CameraX video. Stage 2: transparent real OpenGL 3D. -->
+    <androidx.camera.view.PreviewView android:id="@+id/previewView"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.example.arlocationanchors.GeoGlSurfaceView android:id="@+id/geoGlSurface"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.example.arlocationanchors.PlaneOverlayView android:id="@+id/planeOverlay"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:contentDescription="Выбрать точку на ArUco" />
+    <com.example.arlocationanchors.GeoArOverlayView android:id="@+id/geoOverlay"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <!-- Two small elements only: GPS and options; tapping GPS explains its state. -->
+    <LinearLayout android:id="@+id/topHudPanel"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="top" android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp" android:layout_marginTop="18dp"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:id="@+id/statusText"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="48dp" android:gravity="center_vertical"
+            android:background="@drawable/status_background" android:paddingStart="16dp"
+            android:paddingEnd="10dp" android:maxLines="1" android:ellipsize="end"
+            android:text="GPS · ищем позицию" android:textColor="#FFFFFF"
+            android:textSize="14sp" android:textStyle="bold"
+            android:clickable="true" android:focusable="true"
+            android:contentDescription="Состояние GPS; нажми для подробностей" />
+        <Button android:id="@+id/hudToggleButton"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:layout_marginStart="8dp" android:minWidth="0dp"
+            android:minHeight="0dp" android:padding="0dp"
+            android:backgroundTint="#D51A3945" android:text="⋯"
+            android:textColor="#FFFFFF" android:textSize="23sp"
+            android:contentDescription="Настройки и помощь" />
+    </LinearLayout>
+
+    <!-- One always-visible target with heading; no scatter of numeric diagnostics. -->
+    <com.example.arlocationanchors.AnchorGuideView android:id="@+id/anchorGuide"
+        android:layout_width="match_parent" android:layout_height="80dp"
+        android:layout_gravity="top" android:layout_marginTop="82dp"
+        android:layout_marginStart="16dp" android:layout_marginEnd="16dp"
+        android:clickable="true" android:focusable="true"
+        android:contentDescription="Нажми, чтобы выбрать сохранённую метку" />
+
+    <!-- One short instruction instead of opaque technical statuses. -->
+    <TextView android:id="@+id/actionHintText"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp" android:layout_marginBottom="88dp"
+        android:padding="12dp" android:gravity="center"
+        android:background="@drawable/status_background"
+        android:text="Включи геоданные и дождись координат"
+        android:textColor="#DFE9EA" android:textSize="13sp"
+        android:maxLines="2" android:ellipsize="end" />
+
+    <!-- Primary action remains identifiable on any screen size. -->
+    <LinearLayout android:id="@+id/bottomHudPanel"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:layout_margin="12dp"
+        android:background="@drawable/panel_background" android:padding="8dp"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <Button android:id="@+id/addAnchorButton"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="50dp" android:enabled="false"
+            android:text="Создать здесь" android:textAllCaps="false" android:textSize="12sp" />
+        <Button android:id="@+id/cameraCreateButton"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="50dp" android:enabled="false"
+            android:layout_marginStart="4dp"
+            android:text="Через камеру" android:textAllCaps="false" android:textSize="12sp" />
+        <Button android:id="@+id/attachAnchorButton"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="50dp" android:visibility="gone"
+            android:text="На опору" android:textAllCaps="false" android:textSize="13sp" />
+        <Button android:id="@+id/openJournalButton"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="50dp" android:layout_marginStart="6dp"
+            android:text="Метки" android:textAllCaps="false" android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Retained as invisible bindings for diagnostics and backward compatibility. -->
+    <LinearLayout android:id="@+id/advancedControls"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:orientation="vertical" android:visibility="gone">
+        <TextView android:id="@+id/locationText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/accuracyText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/headingText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/cameraStatusText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/glStatusText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/compassWarningText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" />
+        <TextView android:id="@+id/planeStatusText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/visibleCountText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/focusText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/cutoffText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/nearestText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/anchorsText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <SeekBar android:id="@+id/cutoffSeekBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:max="475" />
+        <Button android:id="@+id/locationSettingsButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Button android:id="@+id/refreshGpsButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Button android:id="@+id/diagnosticsButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Button android:id="@+id/capturePlaneButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Button android:id="@+id/resetPlaneButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Button android:id="@+id/restartCameraButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Button android:id="@+id/toggle3dButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Button android:id="@+id/clearFocusButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/centerCrosshair" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:id="@+id/miniArControls"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:visibility="gone">
+            <Button android:id="@+id/quickCaptureButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <Button android:id="@+id/quickPlaceButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <Button android:id="@+id/quickAttachButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

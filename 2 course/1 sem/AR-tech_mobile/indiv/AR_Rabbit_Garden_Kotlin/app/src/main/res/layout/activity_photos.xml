@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent"
+ android:orientation="vertical" android:background="#101D18" android:padding="16dp">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:text="Фотографии сада" android:textColor="#FFFFFF" android:textSize="26sp" android:textStyle="bold"/>
+ <TextView android:id="@+id/summaryText" android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:layout_marginTop="12dp" android:textColor="#B4E7CD" android:textSize="14sp"/>
+ <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+  android:layout_marginTop="12dp" android:fillViewport="true">
+  <GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+   android:id="@+id/grid" android:layout_width="match_parent" android:layout_height="wrap_content"
+   android:columnCount="3"/>
+ </ScrollView>
+ <Button android:id="@+id/doneButton" android:layout_width="match_parent" android:layout_height="52dp"
+  android:text="В меню" android:background="@drawable/action" android:textColor="#123322" android:textAllCaps="false"/>
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:background="#101D18">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Настройки AR" android:textSize="28sp" android:textStyle="bold" android:textColor="#FFFFFF"/>
+  <CheckBox android:id="@+id/gridCheck" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32dp"
+   android:text="Показывать сетку поверхности" android:textColor="#FFFFFF" android:buttonTint="#67DAB6"/>
+  <CheckBox android:id="@+id/geotagCheck" android:layout_width="match_parent"
+   android:layout_height="wrap_content" android:layout_marginTop="16dp"
+   android:text="Сохранять GPS-метку (не влияет на AR)"
+   android:textColor="#FFFFFF" android:buttonTint="#67DAB6"/>
+  <TextView android:id="@+id/speedLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+   android:text="Скорость кроликов" android:textColor="#FFFFFF" android:textSize="17sp"/>
+  <SeekBar android:id="@+id/speedBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="45"/>
+  <TextView android:id="@+id/sizeLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+   android:text="Размер кроликов" android:textColor="#FFFFFF" android:textSize="17sp"/>
+  <SeekBar android:id="@+id/sizeBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="40"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26dp"
+   android:text="Распознавание: ORB + RANSAC + solvePnP. Плоскость требует выраженной текстуры или маркера ArUco 0. GPS не используется."
+   android:textColor="#AACDBD" android:textSize="14sp"/>
+  <Button android:id="@+id/doneButton" android:layout_width="match_parent" android:layout_height="55dp"
+   android:layout_marginTop="32dp" android:background="@drawable/action" android:text="Готово" android:textAllCaps="false" android:textColor="#123322"/>
+ </LinearLayout>
+</ScrollView>

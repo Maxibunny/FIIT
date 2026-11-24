@@ -1,0 +1,28 @@
+// Stable Android build configuration for the Huawei version.
+// IMPORTANT: use Gradle Wrapper and JDK 17 in Android Studio.
+buildscript {
+    ext.kotlin_version = '1.9.20'
+
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://developer.huawei.com/repo/' }
+    }
+
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.2.2'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://developer.huawei.com/repo/' }
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

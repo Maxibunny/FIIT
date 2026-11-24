@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent"
+ android:orientation="vertical" android:background="#101D18" android:padding="18dp">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:text="Кролики и координаты" android:textColor="#FFFFFF"
+  android:textSize="26sp" android:textStyle="bold"/>
+ <TextView android:id="@+id/summaryText" android:layout_width="match_parent"
+  android:layout_height="wrap_content" android:layout_marginTop="12dp"
+  android:textColor="#C5EBD8" android:textSize="15sp"/>
+ <!-- Карточки заполняются из сохранённого JSON, а не из демонстрационного списка. -->
+ <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+  android:layout_weight="1" android:layout_marginTop="16dp" android:fillViewport="true">
+  <LinearLayout android:id="@+id/rabbitList" android:orientation="vertical"
+   android:layout_width="match_parent" android:layout_height="wrap_content"/>
+ </ScrollView>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:layout_marginBottom="12dp" android:textColor="#9FBBAF" android:textSize="12sp"
+  android:text="U, V — координаты относительно поверхности OpenCV. Размеры в метрах приблизительны. Удаление не удаляет фотографии."/>
+ <Button android:id="@+id/doneButton" android:layout_width="match_parent"
+  android:layout_height="52dp" android:text="Назад" android:background="@drawable/action"
+  android:textColor="#123322" android:textAllCaps="false"/>
+</LinearLayout>

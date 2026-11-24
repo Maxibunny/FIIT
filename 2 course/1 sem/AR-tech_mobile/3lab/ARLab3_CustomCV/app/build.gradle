@@ -1,0 +1,74 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.beckett.arlab3cvclean'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.beckett.arlab3cvclean'
+        minSdk 23
+        targetSdk 36
+        versionCode 8
+        versionName '8.0-final-no-artifact'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    /*
+     * ВАЖНОЕ ИСПРАВЛЕНИЕ.
+     * Мы намеренно НЕ используем стандартную папку app/src/main.
+     * Android Gradle Plugin компилирует ТОЛЬКО app/src/customcv.
+     *
+     * Поэтому даже если в каталоге проекта случайно останутся старые файлы
+     * app/src/main/java/com/beckett/arlab3 с Huawei AR Engine,
+     * они НЕ ПОПАДУТ В СБОРКУ и не смогут вызвать старые 85 ошибок.
+     */
+    sourceSets {
+        main {
+            java.srcDirs = ['src/customcv/java']
+            res.srcDirs = ['src/customcv/res']
+            manifest.srcFile 'src/customcv/AndroidManifest.xml'
+        }
+    }
+
+    // OpenCV содержит нативную библиотеку. Оставляем её как есть при debug-сборке.
+    packaging {
+        jniLibs {
+            keepDebugSymbols += ['**/libopencv_java4.so', '**/libc++_shared.so']
+        }
+    }
+}
+
+dependencies {
+    // В твоём последнем build-log OpenCV AAR уже успешно скачался/распаковался:
+    // Gradle дошёл до libopencv_java4.so. Здесь больше НЕТ Huawei/Google AR SDK.
+    implementation 'org.opencv:opencv:4.12.0'
+}
+
+// Диагностическая задача: ./gradlew :app:verifyCleanSources
+// Она проверяет именно АКТИВНЫЙ source set, который участвует в сборке.
+tasks.register('verifyCleanSources') {
+    doLast {
+        def activeRoot = file('src/customcv/java')
+        def bad = fileTree(activeRoot).matching {
+            include '**/*.java'
+        }.files.findAll { f ->
+            // Проверяем именно import-строки. Упоминания ARCore/Huawei в README-комментариях
+            // разрешены: они нужны для объяснения преподавателю, почему используется CustomCV.
+            def lines = f.readLines('UTF-8')
+            lines.any { line ->
+                def x = line.trim()
+                x.startsWith('import com.huawei.hiar') || x.startsWith('import com.google.ar.core')
+            }
+        }
+        if (!bad.isEmpty()) {
+            throw new GradleException("В активном CustomCV source set найдены AR SDK imports: ${bad}")
+        }
+        println 'CLEAN SOURCE CHECK: OK — Huawei ARCore sources are not active.'
+    }
+}

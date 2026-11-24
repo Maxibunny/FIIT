@@ -1,0 +1,17 @@
+ОТКРЫВАЙТЕ ЭТУ ПАПКУ КАК ОТДЕЛЬНЫЙ ANDROID STUDIO PROJECT.
+
+Версия: FINAL_NO_ARTIFACT 8.0
+
+Главное исправление:
+- удалён второй повернутый display-слой камеры;
+- JavaCameraView теперь единственный preview на весь экран;
+- верхний HUD и нижняя панель остаются поверх камеры;
+- CV-алгоритм, 800x600, ORB/RANSAC/Homography/CustomARAnchor не менялись.
+
+Перед запуском:
+1. Gradle Sync
+2. Build -> Clean Project
+3. Build -> Rebuild Project
+4. Установить/запустить на телефоне
+
+Для автоматической очистки и сборки можно запустить CLEAN_PROJECT.bat.

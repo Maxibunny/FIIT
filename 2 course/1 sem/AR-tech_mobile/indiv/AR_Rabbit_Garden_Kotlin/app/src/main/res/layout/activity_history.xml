@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+ android:padding="22dp" android:background="#101D18">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="История сада"
+  android:textSize="28sp" android:textColor="#FFFFFF" android:textStyle="bold"/>
+ <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+  android:layout_marginTop="18dp" android:fillViewport="true">
+  <TextView android:id="@+id/historyText" android:layout_width="match_parent" android:layout_height="wrap_content"
+   android:textSize="16sp" android:textColor="#C1E5D3" android:lineSpacingExtra="4dp"/>
+ </ScrollView>
+ <Button android:id="@+id/doneButton" android:layout_width="match_parent" android:layout_height="55dp"
+  android:background="@drawable/action" android:text="В главное меню" android:textAllCaps="false" android:textColor="#123322"/>
+</LinearLayout>

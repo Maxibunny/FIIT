@@ -1,0 +1,23 @@
+FINAL NO-ARTIFACT CHECK
+=======================
+
+Visual fix:
+- exactly ONE camera preview exists: JavaCameraView;
+- processed_preview/ImageView display layer removed;
+- no Core.rotate() display copy;
+- no duplicate rotated camera rectangle;
+- top HUD and bottom controls still overlay the full-screen camera;
+- camera processing limit remains 800x600;
+- ORB/RANSAC/homography/CustomARAnchor logic unchanged.
+
+Documentation check:
+- every Java method has explanatory Javadoc/comment;
+- README explains startup flow, plane tracking, Anchor logic and object geometry;
+- README explains why ARCore/Huawei AR Engine were replaced by CustomCV;
+- LAB_REQUIREMENTS_MAPPING.md maps each lab requirement to implementation.
+
+Static verification performed before packaging:
+- Java sources compiled against local Android/OpenCV stubs;
+- XML resources parsed successfully;
+- no active Huawei ARCore imports;
+- ZIP integrity checked.

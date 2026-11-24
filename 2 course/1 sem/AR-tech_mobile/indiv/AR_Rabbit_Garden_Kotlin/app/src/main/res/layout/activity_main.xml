@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+<LinearLayout
+ android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+ android:gravity="center" android:padding="26dp" android:background="#101D18">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:text="AR КРОЛИЧИЙ САД" android:textSize="31sp" android:textStyle="bold" android:textColor="#E5FFF5"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+  android:text="Поставь кроликов на поверхность. Покорми их травой — они найдут дорогу домой."
+  android:textSize="16sp" android:lineSpacingExtra="5dp" android:textColor="#B3CFC1"/>
+ <Button android:id="@+id/startArButton" android:layout_width="match_parent" android:layout_height="56dp"
+  android:layout_marginTop="27dp" android:background="@drawable/action" android:text="НАЧАТЬ AR"
+  android:textColor="#11281D" android:textAllCaps="false" android:textSize="18sp"/>
+ <Button android:id="@+id/settingsButton" android:layout_width="match_parent" android:layout_height="52dp"
+  android:layout_marginTop="14dp" android:background="@drawable/secondary" android:text="Настройки AR"
+  android:textColor="#E7FFF4" android:textAllCaps="false"/>
+ <Button android:id="@+id/historyButton" android:layout_width="match_parent" android:layout_height="52dp"
+  android:layout_marginTop="14dp" android:background="@drawable/secondary" android:text="История кормлений"
+  android:textColor="#E7FFF4" android:textAllCaps="false"/>
+ <Button android:id="@+id/photosButton" android:layout_width="match_parent" android:layout_height="52dp"
+  android:layout_marginTop="12dp" android:background="@drawable/secondary" android:text="Фотографии сада"
+  android:textColor="#E7FFF4" android:textAllCaps="false"/>
+ <Button android:id="@+id/rabbitsButton" android:layout_width="match_parent" android:layout_height="52dp"
+  android:layout_marginTop="12dp" android:background="@drawable/secondary" android:text="Кролики и координаты"
+  android:textColor="#E7FFF4" android:textAllCaps="false"/>
+ <Button android:id="@+id/helpPageButton" android:layout_width="match_parent" android:layout_height="52dp"
+  android:layout_marginTop="12dp" android:background="@drawable/secondary" android:text="Подсказки и помощь"
+  android:textColor="#E7FFF4" android:textAllCaps="false"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32dp"
+  android:text="OpenCV + CameraX + OpenGL ES 2.0\nБез Google Play Services и ARCore"
+  android:gravity="center" android:textColor="#83A597" android:textSize="12sp"/>
+</LinearLayout>
+</ScrollView>

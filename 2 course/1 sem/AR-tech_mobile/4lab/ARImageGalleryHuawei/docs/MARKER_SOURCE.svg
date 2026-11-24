@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+  <rect width="720" height="720" fill="white"/>
+  <rect x="45" y="45" width="630" height="630" fill="white" stroke="black" stroke-width="28"/>
+
+  <!-- Верхний левый угол: квадрат в квадрате -->
+  <rect x="95" y="95" width="120" height="120" fill="black"/>
+  <rect x="125" y="125" width="60" height="60" fill="white"/>
+
+  <!-- Верхний правый угол: круг с точкой -->
+  <circle cx="565" cy="155" r="60" fill="none" stroke="black" stroke-width="24"/>
+  <circle cx="565" cy="155" r="16" fill="black"/>
+
+  <!-- Нижний левый угол: треугольник с внутренним треугольником -->
+  <path d="M155 500 L95 620 L215 620 Z" fill="black"/>
+  <path d="M155 535 L125 595 L185 595 Z" fill="white"/>
+
+  <!-- Нижний правый угол: три полосы разной длины -->
+  <rect x="500" y="505" width="125" height="22" fill="black"/>
+  <rect x="500" y="555" width="90" height="22" fill="black"/>
+  <rect x="500" y="605" width="55" height="22" fill="black"/>
+
+  <!-- Центральная асимметричная структура -->
+  <line x1="275" y1="255" x2="445" y2="255" stroke="black" stroke-width="18"/>
+  <line x1="275" y1="465" x2="445" y2="465" stroke="black" stroke-width="18"/>
+  <line x1="275" y1="255" x2="275" y2="465" stroke="black" stroke-width="18"/>
+  <line x1="445" y1="255" x2="445" y2="465" stroke="black" stroke-width="18"/>
+
+  <text x="360" y="365" font-family="DejaVu Sans, Arial, sans-serif" font-size="110" font-weight="700" text-anchor="middle" fill="black">AR</text>
+  <text x="360" y="447" font-family="DejaVu Sans, Arial, sans-serif" font-size="88" font-weight="700" text-anchor="middle" fill="black">4</text>
+
+  <!-- Несимметричные маленькие элементы: помогают ORB различать ориентацию -->
+  <circle cx="252" cy="185" r="10" fill="black"/>
+  <circle cx="283" cy="185" r="10" fill="black"/>
+  <rect x="440" y="175" width="25" height="25" fill="black"/>
+  <path d="M475 205 l20 -35 l20 35 z" fill="black"/>
+  <line x1="225" y1="535" x2="275" y2="585" stroke="black" stroke-width="14"/>
+  <line x1="275" y1="535" x2="225" y2="585" stroke="black" stroke-width="14"/>
+</svg>

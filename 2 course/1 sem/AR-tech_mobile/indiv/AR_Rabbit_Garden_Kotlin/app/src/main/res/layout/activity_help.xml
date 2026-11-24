@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent"
+ android:orientation="vertical" android:background="#101D18" android:padding="18dp">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:text="Подсказки и помощь" android:textSize="27sp"
+  android:textStyle="bold" android:textColor="#F0FFF8"/>
+ <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+  android:layout_weight="1" android:layout_marginTop="14dp" android:fillViewport="true">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+   android:orientation="vertical" android:paddingBottom="16dp">
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:text="1. Найди плоскость"
+    android:textStyle="bold" android:textSize="19sp" android:textColor="#81E7C1"/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="6dp" android:textColor="#E2F2E9" android:textSize="15sp"
+    android:text="В AR наведи камеру на неподвижный матовый фактурный участок пола или стола. При необходимости нажми «Найти опору». Когда OpenCV определит опору, появится сетка 8×6. Сетка виртуально расширяет опору и не означает, что приложение измерило весь пол."/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="20dp" android:text="2. Размести кролика"
+    android:textStyle="bold" android:textSize="19sp" android:textColor="#81E7C1"/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="6dp" android:textColor="#E2F2E9" android:textSize="15sp"
+    android:text="Нажми «+ Кролик», затем коснись клетки сетки. Кролик появится в центре выбранной клетки. Можно разместить до 8 кроликов. Каждый помнит свою исходную точку (U, V)."/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="20dp" android:text="3. Покорми травой"
+    android:textStyle="bold" android:textSize="19sp" android:textColor="#81E7C1"/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="6dp" android:textColor="#E2F2E9" android:textSize="15sp"
+    android:text="Нажми «+ Трава» и выбери клетку. К корму отправится только ближайший кролик. Если он занят, дождись окончания кормления. Золотые стрелки показывают путь к траве, голубые — путь домой. После еды кролик подрастает и возвращается к точке появления."/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="20dp" android:text="4. Режим просмотра"
+    android:textStyle="bold" android:textSize="19sp" android:textColor="#81E7C1"/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="6dp" android:textColor="#E2F2E9" android:textSize="15sp"
+    android:text="Кнопка «Плоскость» отключает размещение: можно смотреть на кроликов, траву и сетку. Над кроликами показаны номер и процент роста. Касания в этом режиме ничего не добавляют."/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="20dp" android:text="5. Удаление кроликов"
+    android:textStyle="bold" android:textSize="19sp" android:textColor="#81E7C1"/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="6dp" android:textColor="#E2F2E9" android:textSize="15sp"
+    android:text="Открой «Кролики и координаты» в меню или кнопку «Кролики» в AR. Нажми на карточку нужного кролика или «Удалить», затем подтверди. Место освободится, остальные кролики останутся. Снимки и история не удаляются."/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="20dp" android:text="6. Фотографии и история"
+    android:textStyle="bold" android:textSize="19sp" android:textColor="#81E7C1"/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="6dp" android:textColor="#E2F2E9" android:textSize="15sp"
+    android:text="При добавлении кролика или травы приложение пытается автоматически сохранить кадр с AR-объектами. Кнопка «Фото» делает отдельный снимок. В меню открой «Фотографии сада» или «История кормлений». Снимок возможен только при работающей камере и удачном захвате кадра."/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="20dp" android:text="7. Если потерялась опора"
+    android:textStyle="bold" android:textSize="19sp" android:textColor="#81E7C1"/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="6dp" android:textColor="#E2F2E9" android:textSize="15sp"
+    android:text="Верни камеру к первоначальному фактурному участку, двигайся медленно, обеспечь ровное освещение. При потере ориентиров объекты временно скрываются до повторного распознавания. «Сброс» удаляет кроликов и опору, но сохраняет фотографии."/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="20dp" android:text="8. Настройки и Huawei"
+    android:textStyle="bold" android:textSize="19sp" android:textColor="#81E7C1"/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="6dp" android:textColor="#E2F2E9" android:textSize="15sp"
+    android:text="В «Настройки AR» доступны отображение сетки, скорость, масштаб и необязательное сохранение GPS-метки. GPS не влияет на положение объектов. Используются OpenCV, CameraX и OpenGL ES — Google Play Services и ARCore не нужны. Для точности необходимы ориентиры поверхности: это не полноценный SLAM."/>
+  </LinearLayout>
+ </ScrollView>
+ <Button android:id="@+id/doneButton" android:layout_width="match_parent"
+  android:layout_height="52dp" android:text="Назад" android:background="@drawable/action"
+  android:textColor="#123322" android:textAllCaps="false"/>
+</LinearLayout>
