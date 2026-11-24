@@ -1,0 +1,202 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXCopyFilesBuildPhase section */
+		843CCBDF30580D6F00825E4E /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		843CCBE130580D6F00825E4E /* PigDiceGame */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = PigDiceGame; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		843CCBE330580D6F00825E4E /* PigDiceGame */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PigDiceGame;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		843CCBDE30580D6F00825E4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		843CCBD830580D6F00825E4E = {
+			isa = PBXGroup;
+			children = (
+				843CCBE330580D6F00825E4E /* PigDiceGame */,
+				843CCBE230580D6F00825E4E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		843CCBE230580D6F00825E4E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				843CCBE130580D6F00825E4E /* PigDiceGame */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		843CCBE030580D6F00825E4E /* PigDiceGame */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 843CCBE830580D6F00825E4E /* Build configuration list for PBXNativeTarget "PigDiceGame" */;
+			buildPhases = (
+				843CCBDD30580D6F00825E4E /* Sources */,
+				843CCBDE30580D6F00825E4E /* Frameworks */,
+				843CCBDF30580D6F00825E4E /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				843CCBE330580D6F00825E4E /* PigDiceGame */,
+			);
+			name = PigDiceGame;
+			packageProductDependencies = (
+			);
+			productName = PigDiceGame;
+			productReference = 843CCBE130580D6F00825E4E /* PigDiceGame */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		843CCBD930580D6F00825E4E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					843CCBE030580D6F00825E4E = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 843CCBDC30580D6F00825E4E /* Build configuration list for PBXProject "PigDiceGame" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 843CCBD830580D6F00825E4E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 843CCBE230580D6F00825E4E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				843CCBE030580D6F00825E4E /* PigDiceGame */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		843CCBDD30580D6F00825E4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		843CCBE630580D6F00825E4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		843CCBE730580D6F00825E4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		843CCBE930580D6F00825E4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		843CCBEA30580D6F00825E4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		843CCBDC30580D6F00825E4E /* Build configuration list for PBXProject "PigDiceGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				843CCBE630580D6F00825E4E /* Debug */,
+				843CCBE730580D6F00825E4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		843CCBE830580D6F00825E4E /* Build configuration list for PBXNativeTarget "PigDiceGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				843CCBE930580D6F00825E4E /* Debug */,
+				843CCBEA30580D6F00825E4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 843CCBD930580D6F00825E4E /* Project object */;
+}

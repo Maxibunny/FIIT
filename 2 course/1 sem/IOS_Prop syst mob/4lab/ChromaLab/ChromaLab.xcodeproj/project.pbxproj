@@ -1,0 +1,261 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1C75735162B6A46A2A24DEFC /* ChromaLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF8464FBD2DD3E247E68AEC8 /* ChromaLabApp.swift */; };
+		F73A5E25EC9F387710869EEC /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A0CF472CFC62B5E4B8E1E4 /* ContentView.swift */; };
+		20D1925F518F2E67298BEC83 /* ImageEditorModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07EC481437341DA89F3A232B /* ImageEditorModel.swift */; };
+		E8BBC403E761761CD3E4145D /* ImageFilterEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B96FE904EC57BDB942577527 /* ImageFilterEngine.swift */; };
+		E546D9B0085775CBA1F8BCA8 /* PencilCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BD7CE563B11D40FCAD95BAE /* PencilCanvas.swift */; };
+		F5EDB40A3DF78EE5FA0DA9FF /* FilterControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23884021E664D90A58267359 /* FilterControls.swift */; };
+		A41CEBA3C4CEA17EE7983606 /* PhotoLibrarySaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D173CE3392780142249BCCE /* PhotoLibrarySaver.swift */; };
+		A9881E0CBCFD02AFE849FFD3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4D63FEB09871C65AE92352FD /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		EF8464FBD2DD3E247E68AEC8 /* ChromaLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChromaLabApp.swift; sourceTree = "<group>"; };
+		B6A0CF472CFC62B5E4B8E1E4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		07EC481437341DA89F3A232B /* ImageEditorModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageEditorModel.swift; sourceTree = "<group>"; };
+		B96FE904EC57BDB942577527 /* ImageFilterEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageFilterEngine.swift; sourceTree = "<group>"; };
+		4BD7CE563B11D40FCAD95BAE /* PencilCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PencilCanvas.swift; sourceTree = "<group>"; };
+		23884021E664D90A58267359 /* FilterControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterControls.swift; sourceTree = "<group>"; };
+		0D173CE3392780142249BCCE /* PhotoLibrarySaver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibrarySaver.swift; sourceTree = "<group>"; };
+		4D63FEB09871C65AE92352FD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		212C9A8C64758EC2D7692FEE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A5116DC239F98D35053A9975 /* ChromaLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChromaLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B06F37DB01BE62BC5894E222 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7FAE4AC217EB2036F5BCC48F = {
+			isa = PBXGroup;
+			children = (
+				EA8A65E2B39BD6C2211849B3 /* ChromaLab */,
+				DEC920E63AAC0FAF3C5F92FD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EA8A65E2B39BD6C2211849B3 /* ChromaLab */ = {
+			isa = PBXGroup;
+			children = (
+				EF8464FBD2DD3E247E68AEC8 /* ChromaLabApp.swift */,
+				B6A0CF472CFC62B5E4B8E1E4 /* ContentView.swift */,
+				07EC481437341DA89F3A232B /* ImageEditorModel.swift */,
+				B96FE904EC57BDB942577527 /* ImageFilterEngine.swift */,
+				4BD7CE563B11D40FCAD95BAE /* PencilCanvas.swift */,
+				23884021E664D90A58267359 /* FilterControls.swift */,
+				0D173CE3392780142249BCCE /* PhotoLibrarySaver.swift */,
+				4D63FEB09871C65AE92352FD /* Assets.xcassets */,
+				212C9A8C64758EC2D7692FEE /* Info.plist */,
+			);
+			path = ChromaLab;
+			sourceTree = "<group>";
+		};
+		DEC920E63AAC0FAF3C5F92FD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A5116DC239F98D35053A9975 /* ChromaLab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CC55EEB489082476786C5D39 /* ChromaLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9FB88CF8CCA68E85811A72F /* Build configuration list for PBXNativeTarget "ChromaLab" */;
+			buildPhases = (
+				6B7EC466BF5526C60D551B53 /* Sources */,
+				B06F37DB01BE62BC5894E222 /* Frameworks */,
+				C74CDA90EA6695768AE49829 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = ChromaLab;
+			productName = ChromaLab;
+			productReference = A5116DC239F98D35053A9975 /* ChromaLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		338053A5BDF5AE83F8714C78 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					CC55EEB489082476786C5D39 = {
+						CreatedOnToolsVersion = 14.3;
+					};
+				};
+			};
+			buildConfigurationList = F05579210C86ECC6ED843920 /* Build configuration list for PBXProject "ChromaLab" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ru,
+				Base,
+			);
+			mainGroup = 7FAE4AC217EB2036F5BCC48F;
+			productRefGroup = DEC920E63AAC0FAF3C5F92FD;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CC55EEB489082476786C5D39 /* ChromaLab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C74CDA90EA6695768AE49829 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9881E0CBCFD02AFE849FFD3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6B7EC466BF5526C60D551B53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C75735162B6A46A2A24DEFC /* ChromaLabApp.swift in Sources */,
+				F73A5E25EC9F387710869EEC /* ContentView.swift in Sources */,
+				20D1925F518F2E67298BEC83 /* ImageEditorModel.swift in Sources */,
+				E8BBC403E761761CD3E4145D /* ImageFilterEngine.swift in Sources */,
+				E546D9B0085775CBA1F8BCA8 /* PencilCanvas.swift in Sources */,
+				F5EDB40A3DF78EE5FA0DA9FF /* FilterControls.swift in Sources */,
+				A41CEBA3C4CEA17EE7983606 /* PhotoLibrarySaver.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		027C723C3922405F522CE48B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_BITCODE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				GCC_OPTIMIZATION_LEVEL = 0;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				ENABLE_TESTABILITY = YES;
+			};
+			name = Debug;
+		};
+		E69E1C39721896545609A4F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_BITCODE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				GCC_OPTIMIZATION_LEVEL = s;
+				ENABLE_TESTABILITY = NO;
+			};
+			name = Release;
+		};
+		C09631B1BF76D114CA2E39EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ChromaLab/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.sfedu.chromalab.student;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+			};
+			name = Debug;
+		};
+		CF36590738A823B83F5AF255 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ChromaLab/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.sfedu.chromalab.student;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F05579210C86ECC6ED843920 /* Build configuration list for PBXProject "ChromaLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				027C723C3922405F522CE48B /* Debug */,
+				E69E1C39721896545609A4F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F9FB88CF8CCA68E85811A72F /* Build configuration list for PBXNativeTarget "ChromaLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C09631B1BF76D114CA2E39EE /* Debug */,
+				CF36590738A823B83F5AF255 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 338053A5BDF5AE83F8714C78 /* Project object */;
+}
